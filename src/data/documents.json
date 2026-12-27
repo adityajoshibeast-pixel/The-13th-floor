@@ -1,0 +1,452 @@
+{
+ "plaque": {
+  "id": "plaque",
+  "category": "document",
+  "title": "The brass plaque",
+  "date": "1 September 1979",
+  "style": "brass",
+  "where": "Street, beside the door",
+  "body": "ASHFORD RESIDENCES\nErected upon the foundations of the Ashford Institute\nTwelve storeys\nOpened 1 September 1979\nat half past ten in the morning"
+ },
+ "directory": {
+  "id": "directory",
+  "category": "document",
+  "title": "Building directory",
+  "date": "November 2026",
+  "style": "board",
+  "where": "Reception lobby",
+  "body": "Twelve floors, eight apartments to a floor.\n\n12   1201 Okafor   1202 vacant   1203 D. Reed\n     1204 MORGAN   1205 Lindqvist\n     1207 A. Bell   1208 Castellan\n\nThere is no line for 1206. Nobody has left a gap for it either."
+ },
+ "keyregister": {
+  "id": "keyregister",
+  "category": "document",
+  "title": "Reception key register",
+  "date": "10 to 13 November 2026",
+  "style": "ledger",
+  "where": "Reception desk",
+  "body": "KEYS OUT\n1202  C-11\n1203  B-09\n1204  A-27\n1205  D-31\n1207  A-72\n1208  C-20\n\n13 Nov   Morgan   19:20\n12 Nov   E. Park   08:05\n11 Nov   E. Park   08:10\n10 Nov   E. Park   07:55\n\nUnder the last entry, in the same handwriting, a much older line: \"3 Nov 1983. Dr Ward, lower levels. Not returned.\""
+ },
+ "mailbox1204": {
+  "id": "mailbox1204",
+  "category": "document",
+  "title": "Mailbox label, 1204",
+  "date": "November 2026",
+  "style": "card",
+  "where": "Mailbox alcove",
+  "body": "1204   MORGAN   A-27\n\nThe label is new. The brass frame around it is worn smooth, as though the name in it has been changed very often."
+ },
+ "postcard": {
+  "id": "postcard",
+  "category": "document",
+  "title": "Postcard to nobody",
+  "date": "2 September 1989",
+  "style": "hand",
+  "where": "Mailbox alcove",
+  "body": "Greetings from Ashford.\n\n\"H. - They have taken my name off the box as well as the door. I have set the lock to the day this house opened, day then month, so that at least one of us remembers it. If you ever come up for your letters, that is how.\nC.\"\n\nIt was posted in this building, to this building."
+ },
+ "certificate": {
+  "id": "certificate",
+  "category": "document",
+  "title": "Lift inspection certificate",
+  "date": "10 November 2026",
+  "style": "print",
+  "where": "Inside the lift",
+  "body": "LIFT INSPECTION\nInstallation: Ashford No. 1\nPersons: 8\nEngineer: E. Park\n\nIF THE CAR LOSES ITS PLACE, REPEAT ITS LAST JOURNEY IN THE ORDER IT WAS MADE."
+ },
+ "footage": {
+  "id": "footage",
+  "category": "recording",
+  "title": "Archived lift footage",
+  "date": "13 November 1983",
+  "style": "screen",
+  "where": "Television, Floor 13",
+  "body": "Four floors, over and over: 12, then 9, then 4, then 1.\nThe time in the corner is counting down. Doors open before anybody arrives, and passengers walk out backwards.\nThe film is running in reverse."
+ },
+ "survey1983": {
+  "id": "survey1983",
+  "category": "document",
+  "title": "Notice to residents of Floor 12",
+  "date": "11 November 1983",
+  "style": "type",
+  "where": "Altered 1204, dining table",
+  "body": "ASHFORD INSTITUTE FOR ARCHITECTURAL RESEARCH\n\nResidents are thanked for their patience during the recent survey. Measurements of all apartments on Floor 12 will be completed on the night of Sunday 13 November, at 3 a.m.\n\nThere is no need to be present. There is no need to be absent.\nPlease leave everything exactly where it is.\n\nDr H. Ward, Director"
+ },
+ "phone": {
+  "id": "phone",
+  "category": "recording",
+  "title": "Telephone message",
+  "date": "13 November 1983, 03:10",
+  "style": "tape",
+  "where": "Telephone, Floor 13",
+  "body": "Dr Helen Ward, recording herself three minutes before the power failed.\nFloor 13 is not above Floor 12. It is Floor 12, copied by a machine. The lift has lost its place and must be taken back through its last journey.\n\"And please, whoever you are. Don't switch us off. Not again.\""
+ },
+ "incident": {
+  "id": "incident",
+  "category": "document",
+  "title": "Security incident log",
+  "date": "14 November 2026",
+  "style": "hand",
+  "where": "Security office",
+  "body": "03:00  Lift recalibration, E. Park. As planned.\n03:13  Lift moves. Park says she has not touched it.\n03:15  Lift shows 13. We do not have a 13.\n03:20  Camera 6, basement: Morgan, 1204, walks into the archive. Did not use the door handle.\n03:21  All recordings lose their time stamps.\n03:40  Rang 1204 from the desk. Morgan answered. Asleep, by the sound of it."
+ },
+ "cctv": {
+  "id": "cctv",
+  "category": "photograph",
+  "title": "Six stills, one evening",
+  "date": "13 to 14 November 2026",
+  "style": "photo",
+  "where": "Security office",
+  "body": "19:20 street. 19:26 lobby. 19:41 lift, with the suitcase. 03:13 corridor. 03:15 lift, showing 13. 03:20 basement archive.\nAt 03:20 I was on Floor 13. Somebody with my face was in the basement, looking up at the lens."
+ },
+ "tape1": {
+  "id": "tape1",
+  "category": "recording",
+  "title": "Carrier 91.3",
+  "date": "Autumn 1983",
+  "style": "tape",
+  "where": "Workshop receiver",
+  "body": "Dr Ward: \"A building is not walls. It is the sum of the small decisions people make about where to put a chair.\"\nPALISADE surveys a room for as long as anybody lives in it, until it knows the room well enough to put it back."
+ },
+ "tape2": {
+  "id": "tape2",
+  "category": "recording",
+  "title": "Carrier 97.9",
+  "date": "November 1983",
+  "style": "tape",
+  "where": "Workshop receiver",
+  "body": "Clara Bennett, night desk. The whole of Floor 12 is to be copied in one run: every flat, every drawer, every person asleep.\n\"I asked her what happens to the people. She said, nothing happens to them. That's the point.\""
+ },
+ "tape3": {
+  "id": "tape3",
+  "category": "recording",
+  "title": "Carrier 104.2",
+  "date": "13 November 1983",
+  "style": "tape",
+  "where": "Workshop receiver",
+  "body": "Dr Ward: \"Ninety-seven per cent. If the supply fails now, the run will not stop, Clara. It will only wait.\"\nThen: \"The lift reads thirteen. Isn't that marvellous.\""
+ },
+ "freqlog": {
+  "id": "freqlog",
+  "category": "document",
+  "title": "Receiver log",
+  "date": "November 2026",
+  "style": "hand",
+  "where": "Maintenance workshop",
+  "body": "True carrier, MHz: 91.3, 97.9, 104.2.\nDIAL READS 1.5 LOW. - E.P."
+ },
+ "liftnote": {
+  "id": "liftnote",
+  "category": "document",
+  "title": "Evelyn's lift notes",
+  "date": "10 to 13 November 2026",
+  "style": "hand",
+  "where": "Maintenance workshop",
+  "body": "Tue. Controller counts 13 landings. Counted them myself: 12. Counted again: 12.\nWed. Red-tagged supply behind the motor room, \"CIRCUIT 13 - ISOLATED 6.2.84\". Cable is live-rated and runs down, past B1. There is nothing past B1.\nThu. Reconnected Circuit 13 to clear the fault. Fault cleared.\nFri. The car chimed while the power was off. Five notes. I have never fitted a chime."
+ },
+ "powerlog": {
+  "id": "powerlog",
+  "category": "document",
+  "title": "Load meter, Circuit 13",
+  "date": "November 2026",
+  "style": "print",
+  "where": "Electrical room",
+  "body": "Between 1984 and 2026 the trace is a flat line.\nSince Thursday 12 November, 16:20, it draws as much as the other twelve circuits together, and the load follows somebody's day. It climbs in the evening. It peaks at 03:13. When Apartment 1204 is empty, it drops."
+ },
+ "rota": {
+  "id": "rota",
+  "category": "document",
+  "title": "Laundry rota",
+  "date": "November 1983",
+  "style": "hand",
+  "where": "Laundry room",
+  "body": "SUNDAYS\nMrs Okafor     machine 1   60 degrees   50 minutes\nMr Bell        machine 3   40 degrees   25 minutes\nMiss Hayes     machine 2   30 degrees   35 minutes\nMr Castellan   machine 4   90 degrees   70 minutes\n\nFound in machine: ONE POCKET WATCH. Whose?"
+ },
+ "lobbypair": {
+  "id": "lobbypair",
+  "category": "photograph",
+  "title": "Two photographs of the lobby",
+  "date": "1983 and 2026",
+  "style": "photo",
+  "where": "Building archive",
+  "body": "The tile became oak. The lamps, the clock, the seats and the lift doors have all been changed.\nThe receptionist has not. Same woman, same place, same pen."
+ },
+ "microfilm": {
+  "id": "microfilm",
+  "category": "document",
+  "title": "Ashford Gazette on microfilm",
+  "date": "1968, 1983, 1998",
+  "style": "print",
+  "where": "Building archive",
+  "body": "3 March 1968. INSTITUTE OPENS ITS DOORS. \"Every room leaves an impression,\" says director.\n14 November 1983. BLACKOUT AT 3.13 A.M. Whole of Ashford Residences dark. No injuries. One researcher unaccounted for.\n20 June 1998. ARTHUR BELL, 81. Retired joiner. Lived at Ashford Residences from the day it opened. \"He never missed a Sunday.\""
+ },
+ "ledger": {
+  "id": "ledger",
+  "category": "document",
+  "title": "Card catalogue, drawer P",
+  "date": "1984",
+  "style": "card",
+  "where": "Building archive",
+  "body": "PALISADE, Project. 1971 to 1984. 1.5 m of shelf.\nSee: Ashford Institute, lower levels.\nSee: Reconstruction, first (The Nursery, 9 May 1974).\nWITHDRAWN 6.2.84. NOT TO BE RE-SHELVED.\n\nSomebody has added in pencil: \"You can't shelve what is still open.\""
+ },
+ "amended": {
+  "id": "amended",
+  "category": "document",
+  "title": "Section A-A, as amended",
+  "date": "6 February 1984",
+  "style": "blueprint",
+  "where": "Building archive",
+  "body": "Twelve storeys, one basement. Where the paper has been scraped with a blade, two ghosts are left: a thirteenth floor drawn in dotted line, and three levels of foundation.\nIn the margin: \"Floor 13 - not built. Lower levels - not dug. Apartment 1206 - strike.\""
+ },
+ "sealing": {
+  "id": "sealing",
+  "category": "document",
+  "title": "Order of closure",
+  "date": "6 February 1984",
+  "style": "type",
+  "where": "Storage room, tin trunk",
+  "body": "BY ORDER OF THE TRUSTEES\nThe lower levels are to be closed with concrete on this day. The seal was set at a quarter to five in the afternoon.\nStaff will not discuss the thirteenth floor, there being none.\nDr Ward's personal effects: one trunk. Next of kin: none listed.\nWitnessed: C. Bennett, who asked for it to be recorded that she did not agree."
+ },
+ "st_eleanor": {
+  "id": "st_eleanor",
+  "category": "statement",
+  "title": "Statement: Eleanor Hayes",
+  "date": "given November 2026",
+  "style": "statement",
+  "where": "Reception lobby",
+  "body": "Green tile up to the shoulder. A lift attendant in a brown coat, who says good morning to everyone. Mr Bell going up, tipping his hat.\n\"I go home at six. I must do. I can't think when I last...\""
+ },
+ "st_arthur": {
+  "id": "st_arthur",
+  "category": "statement",
+  "title": "Statement: Arthur Bell",
+  "date": "given November 2026",
+  "style": "statement",
+  "where": "Apartment 1307",
+  "body": "Lives on \"the thirteenth floor, best view in the house\". Lovely brown carpet. The lift attendant tells him to mind the step.\nA lady with a clipboard asked him where he keeps his slippers."
+ },
+ "st_daniel": {
+  "id": "st_daniel",
+  "category": "statement",
+  "title": "Statement: Daniel Reed",
+  "date": "given November 2026",
+  "style": "statement",
+  "where": "Apartment 1203",
+  "body": "Has lived here \"since they were laying the blue carpet. I remember the glue.\" Does not recognise his own studio.\nThe lease on his table says 2021, and he cannot make it be about him."
+ },
+ "st_marcus": {
+  "id": "st_marcus",
+  "category": "statement",
+  "title": "Statement: Marcus Shaw",
+  "date": "given November 2026",
+  "style": "statement",
+  "where": "Security office",
+  "body": "\"Twelve floors. LED lights in the lobby, buttons in the lift. I have walked every landing. Twelve.\""
+ },
+ "st_thomas": {
+  "id": "st_thomas",
+  "category": "statement",
+  "title": "Statement: Thomas Vale",
+  "date": "given November 2026",
+  "style": "statement",
+  "where": "Building archive",
+  "body": "Hired in 2011. The corridor carpets were already blue, the lobby was already oak, and there has never been a lift attendant in his time.\n\"I'd swear to that in any court.\""
+ },
+ "daniel_lease": {
+  "id": "daniel_lease",
+  "category": "document",
+  "title": "Tenancy letter, 1203",
+  "date": "1 March 2021",
+  "style": "type",
+  "where": "Apartment 1203",
+  "body": "Dear Mr Reed,\nWe are pleased to confirm your tenancy of Apartment 1203 from 1 March 2021.\nWe note your request to soundproof the west wall. Please be aware that the apartment on the other side, 1202, has been vacant since 1998 and is not known to make any noise."
+ },
+ "measure": {
+  "id": "measure",
+  "category": "document",
+  "title": "Seven missing metres",
+  "date": "November 2026",
+  "style": "hand",
+  "where": "Floor 12, west wing",
+  "body": "West wing, stud to stud, measured: 13.8 m.\n1205 on the plan: 6.8 m. Lift lobby starts where it ought to.\n7.0 m of building that nobody has drawn. Exactly the width of one apartment."
+ },
+ "clara_wall": {
+  "id": "clara_wall",
+  "category": "photograph",
+  "title": "Clara's wall",
+  "date": "1984 to 1989",
+  "style": "photo",
+  "where": "Apartment 1206",
+  "body": "Five years of string and paper. In the middle: \"12 + 1 = 12?\" and \"the run never closed\".\nAlong the bottom, eight dates in a row. 1968. 1974. 1979. 1983. 1984. 1989. The last two are written in a different ink: 1998. 2026.\nShe has been in this room since 1989."
+ },
+ "clara_diary": {
+  "id": "clara_diary",
+  "category": "document",
+  "title": "Clara's diary",
+  "date": "1984 to 1989",
+  "style": "hand",
+  "where": "Apartment 1206",
+  "body": "6 Feb 84. They poured the concrete at a quarter to five. I stood there until it stopped moving. Helen is under it, about to say something.\n9 May 84. Ten years today since the Nursery, our first. I had forgotten how small the chair was.\n1 Sep 89. Took down my name from the box. They have already taken down the door.\nNo date. The machine does not make ghosts. It makes rooms, and rooms are lonely, so it puts people in them."
+ },
+ "blueprint": {
+  "id": "blueprint",
+  "category": "document",
+  "title": "The original section",
+  "date": "1978",
+  "style": "blueprint",
+  "where": "Building archive",
+  "body": "Six pieces, one drawing. Twelve storeys above ground. Below them B1, B2 and B3: reception, offices, observation, environmental archive, data store, control. In the centre, the Reconstruction Chamber.\nAbove the twelfth floor there is a thirteenth, in dotted line. Somebody has drawn the furniture in."
+ },
+ "protocol": {
+  "id": "protocol",
+  "category": "document",
+  "title": "Visitor protocol",
+  "date": "October 1983",
+  "style": "type",
+  "where": "Research reception",
+  "body": "WELCOME TO THE LOWER LEVELS\nAt the terminal you will be asked for three things.\n1. A STAFF NUMBER. It is printed on every badge. Visitors use the badge of whoever is escorting them.\n2. THE PASSPHRASE. It is the first room we ever brought back: a cot, a rocking horse and a ceiling full of stars.\n3. THE RUN CODE. Read it from the three clocks on the wall, left to right. They are stopped at the hours of our three best runs."
+ },
+ "badge": {
+  "id": "badge",
+  "category": "personal",
+  "title": "Clara Bennett's badge",
+  "date": "1973",
+  "style": "card",
+  "where": "Research reception",
+  "body": "ASHFORD INSTITUTE\nC. BENNETT\nResearch assistant\nPB-0447\n\nOn the back, in biro: \"If found, please return to the living.\""
+ },
+ "ward_journal": {
+  "id": "ward_journal",
+  "category": "document",
+  "title": "Dr Ward's journal",
+  "date": "1974 to 1983",
+  "style": "hand",
+  "where": "Research office",
+  "body": "May 74. The Nursery is finished. The light comes in at the same angle it did in 1952. I sat in the small chair and it held me.\nAug 79. The new building above us is a gift: twelve floors of people who will never know they are being remembered.\nOct 83. It reproduces the residents now, without being asked. A receptionist, very polite. She does not know. I have decided that it would be cruel to tell her. I have decided that it is cruel not to.\n12 Nov 83. If it stops half way, then half of them will be real."
+ },
+ "orgchart": {
+  "id": "orgchart",
+  "category": "document",
+  "title": "The staff board",
+  "date": "1983",
+  "style": "print",
+  "where": "Research office",
+  "body": "Dr H. Ward, Director. C. Bennett, research assistant. R. Ashford, survey. J. Okafor, power.\nOkafor's family still has 1201."
+ },
+ "runlog": {
+  "id": "runlog",
+  "category": "document",
+  "title": "Run log, 13 November 1983",
+  "date": "13 November 1983",
+  "style": "print",
+  "where": "Observation room",
+  "body": "03:00  RUN 13 START. TARGET: FLOOR 12, ENTIRE.\n03:09  60 %\n03:12  90 %\n03:13  97 %   SUPPLY FAILURE\n03:13  OPERATOR IN CHAMBER\n--:--  RUN NOT CLOSED\n--:--  RUN NOT CLOSED\n12 NOV 2026 16:20  SUPPLY RESTORED\n13 NOV 2026 19:20  SUBJECT 13 ENTERED BUILDING. SURVEY RESUMED."
+ },
+ "nursery": {
+  "id": "nursery",
+  "category": "document",
+  "title": "Display case: The Nursery",
+  "date": "9 May 1974",
+  "style": "print",
+  "where": "Environmental archive",
+  "body": "FIRST SUCCESSFUL RECONSTRUCTION\nA child's bedroom, demolished 1952 to widen a road. Rebuilt from fourteen photographs and one memory.\nThe room is accurate to four millimetres. The occupant was not attempted."
+ },
+ "registry": {
+  "id": "registry",
+  "category": "document",
+  "title": "Subject registry",
+  "date": "1983 to 2026",
+  "style": "screen",
+  "where": "Data storage room",
+  "body": "01  HAYES E.     COMPLETE   1983\n02  BELL A.      COMPLETE   1983\n12  WARD H.      97 %       HELD\n13  MORGAN       COMPUTING\n\nEveryone who has ever slept on Floor 12 has a number. Only the finished ones get to walk about."
+ },
+ "playback": {
+  "id": "playback",
+  "category": "recording",
+  "title": "Observation tape, last minute",
+  "date": "13 November 1983, 03:12",
+  "style": "tape",
+  "where": "Observation room",
+  "body": "Clara: \"Nobody is meant to be inside during a run.\"\nWard: \"Somebody has to show it what a person is for. It has the chairs. It doesn't know why they face each other.\"\nThen the lamps go out."
+ },
+ "copy": {
+  "id": "copy",
+  "category": "photograph",
+  "title": "The apartment in the chamber",
+  "date": "November 2026",
+  "style": "photo",
+  "where": "Reconstruction chamber",
+  "body": "My living room, half built. My boxes, still sealed. My coffee cup, with a tide mark at the height I left it.\nOn the sofa, a shape is sitting the way I sit."
+ },
+ "options": {
+  "id": "options",
+  "category": "document",
+  "title": "Resolution memo",
+  "date": "12 November 1983",
+  "style": "type",
+  "where": "Central control room",
+  "body": "IF A RUN CANNOT BE CLOSED, THE OPERATOR HAS THREE COURSES.\n1. RESTORE. Name one plan as true. Everything that does not belong to it will be released.\n2. PRESERVE. Name them all. The operator must remain, to keep them apart.\n3. ISOLATE. Remove the supply. NOT RECOMMENDED. An open run does not end. It waits.\n\nA fourth line has been typed, crossed out, and typed again:\n4. Complete it. Tell it what the people were for."
+ },
+ "skyline": {
+  "id": "skyline",
+  "category": "photograph",
+  "title": "The edge of the city",
+  "date": "November 2026",
+  "style": "photo",
+  "where": "Rooftop",
+  "body": "Past the river there are no lights, only lines. The city has been drawn as far as anybody ever looked out of a window at Ashford Residences, and no further."
+ },
+ "timeline": {
+  "id": "timeline",
+  "category": "document",
+  "title": "The building, in order",
+  "date": "1968 to 2026",
+  "style": "hand",
+  "where": "Apartment 1204",
+  "body": "1968 the Institute opens. 1974 the Nursery. 1979 twelve storeys on top of it. 1983 the run stops at 97 per cent. 1984 the seal. 1989 one flat is struck from the plans. 1998 Arthur dies, and the blue carpet comes. 2026 I turn a key.\nEight dates. Read in order, they are not a haunting. They are a job that nobody finished."
+ },
+ "letter": {
+  "id": "letter",
+  "category": "personal",
+  "title": "A letter in the wrong box",
+  "date": "13 November 1983",
+  "style": "hand",
+  "where": "Mailbox 1206",
+  "body": "Clara,\nIf you are reading this, I was right about the time and wrong about the supply. Don't be sad. I have always wanted to know what a room feels when somebody comes home.\nWhen it is ready to listen, don't tell it what year it is. Tell it what the people were for.\nH."
+ },
+ "watch": {
+  "id": "watch",
+  "category": "personal",
+  "title": "Arthur's pocket watch",
+  "date": "1979",
+  "style": "object",
+  "where": "Laundry room, machine 3",
+  "body": "Silver, warm from the drum, and running. Engraved inside the lid: \"A.B. Mind the step. All my Sundays, M.\""
+ },
+ "chessphoto": {
+  "id": "chessphoto",
+  "category": "personal",
+  "title": "Photograph from the chess table",
+  "date": "June 1979",
+  "style": "photo",
+  "where": "Apartment 1307",
+  "body": "Arthur and his wife at the same table, with the same position on the board. She is laughing. Her hand is on the white queen.\nOn the back: \"She let me look for the answer. She never told me it.\""
+ },
+ "broadcast": {
+  "id": "broadcast",
+  "category": "recording",
+  "title": "Broadcast on channel 13",
+  "date": "November 2026",
+  "style": "tape",
+  "where": "Rooftop aerial",
+  "body": "A picture with no station name: the lobby in green tile, in colour, full of people. Eleanor is at the desk. Arthur is tipping his hat. A girl nobody in the building has ever mentioned is spinning on the lift attendant's stool.\nIt is not a recording. The clock behind them is right."
+ },
+ "song": {
+  "id": "song",
+  "category": "recording",
+  "title": "The lift's five notes",
+  "date": "November 2026",
+  "style": "tape",
+  "where": "Apartment 1203",
+  "body": "Played on Daniel's keyboard, the tune of the lift doors makes the wall answer in a woman's voice, humming.\nIt is the song Helen Ward sang in the Nursery. It was never in any plan. The building kept it anyway."
+ }
+}

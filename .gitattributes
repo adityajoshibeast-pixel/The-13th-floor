@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+store/readme.txt text eol=crlf
+*.glb binary
+*.cell binary
+*.bin binary
+*.ogg binary
+*.mp3 binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary

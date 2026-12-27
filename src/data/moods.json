@@ -1,0 +1,29 @@
+{
+ "rooms": {
+  "exterior": [{ "exposure": 1.12, "grade": { "tint": [0.97, 1, 1.05], "saturation": 0.92 } }],
+  "lobby": [{ "when": "chapter >= 6", "exposure": 1.0, "grade": { "tint": [0.96, 1.01, 1.0], "saturation": 0.82, "contrast": 1.06 } }, { "exposure": 1.02 }],
+  "mail": [{ "exposure": 1.25 }],
+  "security": [{ "exposure": 1.05, "grade": { "tint": [0.97, 1, 1.03], "saturation": 0.9 } }],
+  "corridor12": [{ "when": "c1.slept && chapter <= 2 && !puzzle.P02", "a": 0.34, "exposure": 1.05, "grade": { "saturation": 0.8, "vignette": 0.34 } }, { "when": "chapter >= 6", "a": 0.7, "grade": { "saturation": 0.8 } }, {}],
+  "apt1204": [{ "when": "c1.slept && chapter <= 2 && !puzzle.P02", "a": 0.07, "b": 0, "exposure": 1.25, "grade": { "tint": [0.92, 0.98, 1.1], "saturation": 0.75, "vignette": 0.36 } }, { "when": "chapter >= 6", "a": 0.8, "grade": { "saturation": 0.85 } }, {}],
+  "apt1203": [{ "when": "chapter == 3 && !puzzle.P10", "exposure": 1.05, "grade": { "tint": [1.04, 1, 0.92], "saturation": 0.8 } }, { "exposure": 1.1 }],
+  "apt1206": [{ "exposure": 1.2, "grade": { "tint": [1.02, 1, 0.94], "saturation": 0.88 } }],
+  "stairs": [{ "exposure": 1.1, "grade": { "tint": [0.95, 1.02, 1.0], "saturation": 0.78, "vignette": 0.32 } }],
+  "mirrorroom": [{ "exposure": 1.25, "grade": { "tint": [1.0, 1.0, 0.96], "saturation": 0.85, "vignette": 0.34 } }],
+  "corridor13": [{ "when": "chapter == 2", "a": 0.8, "grade": { "tint": [1.04, 1, 0.9], "saturation": 0.78, "contrast": 1.07, "vignette": 0.34 } }, { "a": 0.86, "grade": { "tint": [1.04, 1, 0.92], "saturation": 0.86, "vignette": 0.3 } }],
+  "alt1204": [{ "a": 0.85, "grade": { "tint": [1.05, 1, 0.9], "saturation": 0.78, "contrast": 1.06, "vignette": 0.34 } }],
+  "apt1207": [{ "a": 0.9, "grade": { "tint": [1.03, 1, 0.94], "saturation": 0.86 } }],
+  "corridorB1": [{ "exposure": 1.05, "grade": { "saturation": 0.85 } }],
+  "laundry": [{ "exposure": 1.05, "grade": { "tint": [0.96, 1.02, 1.0], "saturation": 0.86 } }],
+  "storage": [{ "exposure": 1.05 }], "workshop": [{ "exposure": 1.05 }], "electrical": [{ "exposure": 1.15, "grade": { "tint": [0.95, 1, 1.05] } }], "archive": [{ "exposure": 1.02 }],
+  "rooftop": [{ "exposure": 1.25, "grade": { "tint": [0.95, 1, 1.07], "saturation": 0.85 } }],
+  "reception3": [{ "grade": { "tint": [0.98, 1.02, 0.95], "saturation": 0.86 } }], "spine": [{ "grade": { "tint": [0.98, 1.02, 0.95], "saturation": 0.86 } }], "office3": [{ "grade": { "tint": [1, 1.01, 0.95], "saturation": 0.86 } }],
+  "observation": [{ "exposure": 1.1, "grade": { "tint": [0.97, 1.02, 0.98], "saturation": 0.84 } }], "envarchive": [{ "grade": { "saturation": 0.86 } }], "datastore": [{ "exposure": 1.05, "grade": { "tint": [0.95, 1, 1.06] } }],
+  "chamber": [{ "exposure": 1.12, "grade": { "tint": [0.95, 1, 1.05], "saturation": 0.85, "vignette": 0.32 } }], "control": [{ "exposure": 1.2, "grade": { "tint": [0.95, 1, 1.06], "saturation": 0.88 } }],
+  "loop": [{ "grade": { "saturation": 0.84, "contrast": 1.06, "vignette": 0.32 } }],
+  "finalspace": [{ "exposure": 1.2, "grade": { "tint": [0.94, 1, 1.08], "saturation": 0.9, "vignette": 0.3 } }]
+ },
+ "time": [
+  { "when": "chapter == 1 && !c1.slept", "t": 1160 }, { "when": "chapter <= 2 && !puzzle.P02", "t": 193 }, { "when": "chapter == 2", "t": 201 }, { "when": "chapter == 3", "t": 1145 }, { "when": "chapter == 4", "t": 1170 }, { "when": "chapter == 5", "t": 1360 }, { "when": "chapter >= 6", "t": 193 }
+ ]
+}

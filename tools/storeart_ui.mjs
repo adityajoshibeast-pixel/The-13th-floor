@@ -1,0 +1,6 @@
+/** The Store screenshot with one of the game's own puzzle screens on it:  node tools/storeart_ui.mjs */
+import path from 'node:path'; import { ROOT, open, serveDir } from '../tests/helpers/browser.mjs';
+const s = await serveDir(path.join(ROOT, 'dist')), { browser, page } = await open(s.url + '?debug', { width: 1920, height: 1080, log: false }); await page.waitForSelector('#m-new', { timeout: 180000 });
+await page.evaluate(async () => { const c = T13.ctx; c.settings.preset = 'ultra'; c.settings.resolutionScale = 1; await c.game.applyQuality(); c.ui.menu.hide(); c.audio.muted = true; c.body.setVisibility(false); c.world.set('chapter', 3); c.world.set('met.thomas', true); c.lift.place('B1'); c.rooms.versions.archive = 'present'; c.rooms.clear(['lift']); c.rooms.zone = 'B1'; c.rooms.active = 'archive'; await c.rooms.load('archive'); c.env.syncStory(); c.env.snap(); c.player.setPosition([3.4, 0, 11.6]); c.state.set('play'); await c.game.settle(90000); c.puzzles.start('P04'); });
+await page.waitForSelector('#ph-lobby26 img'); await page.evaluate(() => Promise.all([...document.images].map(i => i.decode()))); await page.waitForTimeout(1200);
+await page.screenshot({ path: path.join(ROOT, 'store/art/07 two photographs.png'), timeout: 200000 }); console.log('07 two photographs'); await browser.close(); s.stop();

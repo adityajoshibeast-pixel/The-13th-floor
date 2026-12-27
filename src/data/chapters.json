@@ -1,0 +1,75 @@
+[
+ { "n": 1, "id": "arrival", "title": "The Arrival", "date": "Friday 13 November 2026", "time": "19:20", "objectives": [
+  { "id": "c1_case", "text": "Pick up your suitcase", "done": "c1.suitcase", "room": "exterior", "hint": "It is on the pavement, by the lamp post." },
+  { "id": "c1_enter", "text": "Get inside, out of the rain", "done": "visited.lobby", "room": "lobby", "hint": "The glass doors under the canopy are open." },
+  { "id": "c1_desk", "text": "Speak to the receptionist", "done": "met.eleanor", "room": "lobby", "hint": "Eleanor is behind the long desk." },
+  { "id": "c1_key", "text": "Find the real key for Apartment 1204", "done": "puzzle.P01", "room": "lobby", "hint": "Your mailbox and the key register both carry the code for 1204. Look for it on the back of a key." },
+  { "id": "c1_dir", "text": "Look at the building directory", "done": "evidence.directory", "room": "lobby", "hint": "It hangs to the right of the lift." },
+  { "id": "c1_up", "text": "Take the lift to Floor 12", "done": "visited.corridor12", "room": "lift", "hint": "Call the lift, step in and press 12." },
+  { "id": "c1_home", "text": "Open Apartment 1204", "done": "c1.home", "room": "apt1204", "hint": "Turn left out of the lift. It is the last door on the far side." },
+  { "id": "c1_unpack", "text": "Unpack the three marked boxes", "done": "unpack_laptop && unpack_photo && unpack_lamp", "count": ["unpack_laptop", "unpack_photo", "unpack_lamp"], "room": "apt1204", "hint": "DESK and PHOTOS are in the living room, BEDROOM is in the bedroom. Hold the interact key." },
+  { "id": "c1_time", "text": "Check the clock and the calendar", "done": "seen.clock1204 && seen.calendar1204", "count": ["seen.clock1204", "seen.calendar1204"], "room": "apt1204", "hint": "The clock is above the desk. The calendar is in the kitchen." },
+  { "id": "c1_door", "text": "Somebody is knocking. Open the front door", "done": "c1.daniel", "room": "apt1204", "hint": "Open the front door and talk to whoever is outside." },
+  { "id": "c1_notice", "text": "Answer the intercom", "done": "c1.notice", "room": "apt1204", "hint": "The intercom is on the wall in the hall, beside the bathroom door." },
+  { "id": "c1_sleep", "text": "Get some sleep", "done": "c1.slept", "room": "apt1204", "hint": "Hold the interact key on the bed." },
+  { "id": "c1_lift", "text": "The lift is here. Go and see why", "done": "seen.btn13", "room": "lift", "hint": "Leave the apartment, walk back to the lift and step inside." }
+ ] },
+ { "n": 2, "id": "button", "title": "The Extra Button", "date": "Saturday 14 November 2026", "time": "03:13", "objectives": [
+  { "id": "c2_press", "text": "Press the button that was not there", "done": "visited.corridor13", "room": "lift", "hint": "It is at the top of the panel, and it is red." },
+  { "id": "c2_flat", "text": "Find the door that ought to be yours", "done": "visited.alt1204", "room": "alt1204", "hint": "It is where your own door is: left out of the lift, last on the far side. The number is wrong." },
+  { "id": "c2_look", "text": "Work out what has changed in the apartment", "done": "seen.alt.calendar && seen.alt.photo && seen.alt.clock && seen.alt.mirror && seen.alt.tv", "count": ["seen.alt.calendar", "seen.alt.photo", "seen.alt.clock", "seen.alt.mirror", "seen.alt.tv"], "room": "alt1204", "hint": "Look at the calendar, the photograph, the clock, the television and the bathroom mirror." },
+  { "id": "c2_phone", "text": "Answer the telephone", "done": "evidence.phone", "room": "alt1204", "hint": "It is ringing on the sideboard, near the photograph." },
+  { "id": "c2_loop", "text": "Take the lift back to Floor 12", "done": "c2.loops >= 1", "room": "lift", "hint": "Go back to the lift and press 12." },
+  { "id": "c2_p02", "text": "Take the lift back through its last journey", "done": "puzzle.P02", "room": "lift", "hint": "The television shows that journey, but watch the time stamp: the film runs backwards." },
+  { "id": "c2_home", "text": "Go home", "done": "c2.home", "room": "apt1204", "hint": "Blue carpet. Walk back to 1204." }
+ ] },
+ { "n": 3, "id": "versions", "title": "Different Versions", "date": "Saturday 14 November 2026", "time": "19:05", "objectives": [
+  { "id": "c3_marcus", "text": "Tell the security guard what happened", "done": "c3.cctv", "room": "security", "hint": "The SECURITY door is in the wall behind the reception desk, at the street end." },
+  { "id": "c3_p03", "text": "Put last night's recordings in order", "done": "puzzle.P03", "room": "security", "hint": "Use the desk with the monitors. Look at the clocks and at what you are carrying." },
+  { "id": "c3_pass", "text": "Talk to Marcus about the last recording", "done": "pass.b1", "room": "security", "hint": "He is still in the office." },
+  { "id": "c3_b1", "text": "Take the lift down to the basement", "done": "visited.corridorB1", "room": "corridorB1", "hint": "Press B1. Marcus's pass makes the button work." },
+  { "id": "c3_people", "text": "Find Evelyn in the workshop and Thomas in the archive", "done": "met.evelyn_b1 && met.thomas", "count": ["met.evelyn_b1", "met.thomas"], "room": "corridorB1", "hint": "Coming out of the lift, WORKSHOP is on the right and ARCHIVE on the left." },
+  { "id": "c3_p05", "text": "Recover the voice on Evelyn's receiver", "done": "puzzle.P05", "room": "workshop", "hint": "The log beside the bench lists three true frequencies, and the dial reads 1.5 low." },
+  { "id": "c3_p04", "text": "Compare Thomas's two photographs", "done": "puzzle.P04", "room": "archive", "hint": "The light box is on his desk at the back of the archive." },
+  { "id": "c3_circuit", "text": "Ask Evelyn about the voice", "done": "lift13.day", "room": "workshop", "hint": "Go back to the workshop and talk to her." },
+  { "id": "c3_arthur", "text": "Return to Floor 13 and find Arthur Bell", "done": "evidence.st_arthur", "room": "apt1207", "hint": "Press 13. His door, 1307, is on the lift side of the east corridor." },
+  { "id": "c3_daniel", "text": "Look in on Daniel in 1203", "done": "evidence.st_daniel", "room": "apt1203", "hint": "Floor 12, the door next to yours." },
+  { "id": "c3_all", "text": "Collect a statement from all five residents", "done": "evidence.st_eleanor && evidence.st_arthur && evidence.st_daniel && evidence.st_marcus && evidence.st_thomas", "count": ["evidence.st_eleanor", "evidence.st_arthur", "evidence.st_daniel", "evidence.st_marcus", "evidence.st_thomas"], "room": "lobby", "hint": "Eleanor, Arthur, Daniel, Marcus and Thomas. Your journal shows which statement is missing." },
+  { "id": "c3_p10", "text": "Date the five statements on your evidence board", "done": "puzzle.P10", "room": "apt1204", "hint": "The board is in 1204, in the kitchen. Every statement contains one detail that can only belong to one year." }
+ ] },
+ { "n": 4, "id": "impossible", "title": "The Impossible Building", "date": "Sunday 15 November 2026", "time": "19:30", "objectives": [
+  { "id": "c4_call", "text": "Answer the intercom", "done": "stairs.open", "room": "apt1204", "hint": "It is in the hall of 1204." },
+  { "id": "c4_stairs", "text": "Take the stairs at the end of the corridor", "done": "visited.stairs", "room": "stairs", "hint": "The metal door at the far east end, past your own." },
+  { "id": "c4_p07", "text": "Find the way off the staircase", "done": "puzzle.P07", "room": "stairs", "hint": "Read the six lamps in the well from the bottom up. Lit means ascend, dark means descend." },
+  { "id": "c4_p08", "text": "Guide the light to the lens", "done": "puzzle.P08", "room": "mirrorroom", "hint": "Go through the red door. Turn each mirror until the beam bends towards the next one." },
+  { "id": "c4_b", "text": "Take the blueprint and the laser measure", "done": "evidence.frag_b", "room": "mirrorroom", "hint": "They are under the green lamp in the corner of the mirror room." },
+  { "id": "c4_out", "text": "Leave through the door marked 1202", "done": "c4.back12", "room": "corridor12", "hint": "The beam has unlocked it." },
+  { "id": "c4_p09", "text": "Measure the west wing of Floor 12", "done": "puzzle.P09", "room": "corridor12", "hint": "Stand at each brass stud in the skirting and hold the interact key. Compare the total with the plan." },
+  { "id": "c4_clara", "text": "Meet whoever lives behind the wall", "done": "met.clara", "room": "apt1206", "hint": "Open the door that was under the wallpaper." },
+  { "id": "c4_p06", "text": "Set Clara's four clocks to the right times", "done": "puzzle.P06", "room": "apt1206", "hint": "The plaque outside, the phone message, the order of closure and your own arrival." },
+  { "id": "c4_frag", "text": "Collect all six pieces of the first plan", "done": "evidence.frag_a && evidence.frag_b && evidence.frag_c && evidence.frag_d && evidence.frag_e && evidence.frag_f", "count": ["evidence.frag_a", "evidence.frag_b", "evidence.frag_c", "evidence.frag_d", "evidence.frag_e", "evidence.frag_f"], "room": "archive", "hint": "Two on Clara's table, one on Thomas's drawing table, one on the bench on the stairs, one from the mirror room and one from Arthur." },
+  { "id": "c4_p11", "text": "Assemble the plan on the archive drawing table", "done": "puzzle.P11", "room": "archive", "hint": "Use the big table in the middle of the archive. Match the lines across the torn edges." },
+  { "id": "c4_b3", "text": "Show the plan to the lift, and go down to B3", "done": "visited.reception3", "room": "reception3", "hint": "There is a new button at the bottom of the panel." }
+ ] },
+ { "n": 5, "id": "palisade", "title": "Project PALISADE", "date": "Sunday 15 November 2026", "time": "22:40", "objectives": [
+  { "id": "c5_p13", "text": "Get past the access terminal", "done": "puzzle.P13", "room": "reception3", "hint": "Read the visitor protocol on the desk. Everything it asks for is in this room." },
+  { "id": "c5_records", "text": "Recover the five project records", "done": "evidence.ward_journal && evidence.runlog && evidence.playback && evidence.nursery && evidence.registry", "count": ["evidence.ward_journal", "evidence.runlog", "evidence.playback", "evidence.nursery", "evidence.registry"], "room": "spine", "hint": "Offices, observation (two), environments and data. All four doors open off the long corridor." },
+  { "id": "c5_control", "text": "Read the console in the control room", "done": "c5.resumed", "room": "control", "hint": "The orange door at the end of the corridor is open now." },
+  { "id": "c5_chamber", "text": "Go to whoever is speaking in the chamber", "done": "c5.helen", "room": "chamber", "hint": "Through the observation room." },
+  { "id": "c5_up", "text": "Go back up to the lobby", "done": "chapter >= 6", "room": "lobby", "hint": "Take the lift to G." }
+ ] },
+ { "n": 6, "id": "reconstruction", "title": "The Reconstruction", "date": "Monday 16 November 1983, 2026", "time": "03:13", "objectives": [
+  { "id": "c6_eleanor", "text": "Speak to Eleanor", "done": "c6.eleanor", "room": "lobby", "hint": "She is still at the desk. What you tell her matters." },
+  { "id": "c6_door", "text": "Take the new door by the seats", "done": "visited.loop", "room": "loop", "hint": "It is in the east wall of the lobby, and it has a 12 on it." },
+  { "id": "c6_p12", "text": "Get to the end of the corridor", "done": "puzzle.P12", "room": "loop", "hint": "If nothing has changed, walk on. If anything has, turn round and go back. Five right in a row." },
+  { "id": "c6_roof", "text": "Find Daniel on the roof", "done": "c6.daniel", "room": "rooftop", "hint": "He is by the parapet, looking at the city." },
+  { "id": "c6_p14", "text": "Go home and put the building's history in order", "done": "puzzle.P14", "room": "apt1204", "hint": "The lift comes up to the roof. Use the evidence board in 1204." },
+  { "id": "c6_choices", "text": "Listen", "done": "c6.choices", "room": "apt1204", "hint": "Clara is speaking through the wall." },
+  { "id": "c6_13", "text": "Take the lift to Floor 13", "done": "visited.finalspace", "room": "finalspace", "hint": "Make sure you have found everything you want first. There is no way back from this one." }
+ ] },
+ { "n": 7, "id": "final", "title": "The Final Floor", "date": "All of them", "time": "--:--", "objectives": [
+  { "id": "c7_p15", "text": "Give every anchor its true year", "done": "puzzle.P15", "room": "finalspace", "hint": "Each anchor belongs to the year in which that thing was last certain. The city was never finished at all." },
+  { "id": "c7_helen", "text": "Speak to Dr Ward", "done": "c7.helen", "room": "finalspace", "hint": "She is standing at the far end of the room you have made." },
+  { "id": "c7_end", "text": "Tell the building how to finish", "done": "ending.chosen", "room": "finalspace", "hint": "Use the console beside her." }
+ ] }
+]

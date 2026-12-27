@@ -1,0 +1,20 @@
+{
+ "bell": [{ "sound": "bell", "say": "lk_bell", "once": true }, { "sound": "bell" }],
+ "painting12": [{ "when": "chapter == 2 && room == 'corridor13'", "say": "lk_paint2", "set": "seen.painting13" }, { "when": "room == 'corridor13'", "say": "lk_paint3" }, { "when": "seen.painting13", "say": "lk_paint1b" }, { "say": "lk_paint1" }],
+ "notice12": [{ "when": "room == 'corridor13'", "say": "lk_notice2" }, { "say": "lk_notice1" }],
+ "photo1204": [{ "say": "lk_photo" }],
+ "photos1207": [{ "say": "lk_photos1207" }],
+ "clock1207": [{ "say": "lk_clock1207" }],
+ "theodolite": [{ "say": "lk_theodolite", "sound": "dial_click" }],
+ "musicbox": [{ "sound": "musicbox", "say": "lk_musicbox", "wait": 4.2 }],
+ "scale_model": [{ "say": "lk_model" }],
+ "jars": [{ "say": "lk_jars" }],
+ "nursery_photo": [{ "say": "lk_nursery" }],
+ "breaker13": [{ "say": "lk_breaker" }],
+ "phone13": [{ "sound": "phone_up", "say": "lk_phone13" }],
+ "drawer:desk1204": [{ "say": "lk_deskdrawer", "once": true }],
+ "drawer:bed1204": [{ "say": "lk_beddrawer", "once": true }],
+ "cupboard:kitchen1204": [{ "say": "lk_cupboard", "once": true }],
+ "cupboard:locker": [{ "say": "lk_locker", "once": true }],
+ "drawer:bell1207": [{ "say": "lk_belldrawer", "once": true }]
+}

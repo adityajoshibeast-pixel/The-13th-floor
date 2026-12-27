@@ -1,0 +1,13 @@
+[
+ { "id": "extra_button", "name": "The extra button", "room": "lift", "trigger": "c1.slept", "resolve": "", "effect": { "set": { "lift.has13": true } }, "why": "Circuit 13 is live again, so the controller can see the landing it was built with." },
+ { "id": "altered_apartment", "name": "Altered Apartment 1204", "room": "alt1204", "trigger": "visited.corridor13", "resolve": "puzzle.P02", "effect": {}, "why": "PALISADE's 1983 copy of Floor 12, joined to the present by the lift." },
+ { "id": "late_mirror", "name": "The late reflection", "room": "alt1204", "trigger": "visited.alt1204", "resolve": "ending.chosen", "effect": { "mirror": 0.8 }, "why": "The mirror shows the copy that is being computed, not the person in front of it." },
+ { "id": "lift_returns", "name": "Twelve is thirteen", "room": "lift", "trigger": "evidence.phone", "resolve": "puzzle.P02", "effect": {}, "why": "The lift has lost its place and repeats the last landing it knows." },
+ { "id": "overwritten_neighbour", "name": "Daniel's altered apartment", "room": "apt1203", "trigger": "chapter >= 3", "resolve": "puzzle.P10", "effect": { "version": ["apt1203", "altered", "present"] }, "why": "The run is writing the 1998 tenant's flat over Daniel's." },
+ { "id": "endless_stairs", "name": "The staircase that returns", "room": "stairs", "trigger": "stairs.open", "resolve": "puzzle.P07", "effect": { "portal": "stairs" }, "why": "Only one landing of the service stair was ever surveyed, so there is only one." },
+ { "id": "wrong_door", "name": "The door marked 1202", "room": "mirrorroom", "trigger": "puzzle.P08", "resolve": "puzzle.P09", "effect": {}, "why": "The mirror room was surveyed in 1983 and pasted behind the wrong door." },
+ { "id": "missing_flat", "name": "Seven missing metres", "room": "corridor12", "trigger": "p09.located", "resolve": "puzzle.P09", "effect": {}, "why": "1206 was struck from the plans in 1984, and the building believes its plans." },
+ { "id": "merged_lobby", "name": "Three lobbies at once", "room": "lobby", "trigger": "chapter >= 6", "resolve": "ending.chosen", "effect": { "version": ["lobby", "merged", "present"] }, "why": "The resumed run is placing 1979, 1983 and 2026 in the same volume." },
+ { "id": "repeating_corridor", "name": "The corridor that repeats", "room": "loop", "trigger": "c6.eleanor", "resolve": "puzzle.P12", "effect": { "portal": "loop" }, "why": "An unfinished join: the corridor is repeated until an observer confirms which copy is true." },
+ { "id": "drawn_city", "name": "The unfinished city", "room": "rooftop", "trigger": "puzzle.P12", "resolve": "ending.chosen", "effect": { "grid": 1 }, "why": "Nothing was ever surveyed beyond the view from the windows." }
+]

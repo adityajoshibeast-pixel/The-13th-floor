@@ -1,0 +1,9 @@
+/** Puts the title on the poster and the box art for the Microsoft Store (in the upper two thirds, as the Store asks):  node tools/assets/store_titles.mjs */
+import { chromium } from 'playwright'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), ART = path.join(ROOT, 'store/art'), OUT = path.join(ROOT, 'store/listing'), b64 = f => fs.readFileSync(f).toString('base64'); fs.mkdirSync(OUT, { recursive: true });
+const font = b64(path.join(ROOT, 'node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-700-normal.woff2')); const b = await chromium.launch(), p = await b.newPage();
+for (const [from, to, w, h, size, top] of [['poster.png', 'Poster art 1440x2160.png', 1440, 2160, 206, 250], ['box.png', 'Box art 2160x2160.png', 2160, 2160, 300, 236]]) {
+  await p.setViewportSize({ width: w, height: h }); await p.setContent(`<style>@font-face{font-family:C;font-weight:700;src:url(data:font/woff2;base64,${font})}*{margin:0}body{width:${w}px;height:${h}px;overflow:hidden;background:#000}</style><img id="i" src="data:image/png;base64,${b64(path.join(ART, from))}" style="position:absolute;inset:0;width:100%;height:100%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,7,.985) 0,rgba(6,6,7,.98) 26%,rgba(6,6,7,.72) 34%,rgba(6,6,7,0) 47%),radial-gradient(ellipse at 50% 62%,transparent 38%,rgba(4,4,5,.72) 100%)"></div>
+  <div style="position:absolute;left:0;right:0;top:${top}px;text-align:center;font:700 ${size}px/1 C;color:#f1e7d0;font-variant-numeric:lining-nums;letter-spacing:-.005em;text-shadow:0 0 ${size * 0.5}px rgba(255,170,70,.28)">The 13th Floor</div>`); await p.evaluate(() => Promise.all([document.fonts.load('700 100px C'), document.querySelector('#i').decode()])); await p.screenshot({ path: path.join(OUT, to) }); console.log(to);
+}
+await b.close();

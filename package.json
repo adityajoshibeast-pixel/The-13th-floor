@@ -1,0 +1,51 @@
+{
+  "name": "the-13th-floor",
+  "productName": "The 13th Floor",
+  "version": "1.0.1",
+  "description": "THE 13TH FLOOR - a near-realistic 3D psychological horror mystery. Every time you return, something changes.",
+  "author": "Aditya Joshi (paperandpixel)",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tests",
+    "lint": "eslint . --max-warnings 0",
+    "test:unit": "vitest run",
+    "test": "node tests/run-all.mjs",
+    "bake": "node tools/bake/run.mjs",
+    "desktop:dev": "electron desktop/main.cjs",
+    "desktop:build": "node tools/package-desktop.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@electron/asar": "^4.3.4",
+    "@eslint/js": "^10.0.1",
+    "@fontsource/caveat": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.0",
+    "@fontsource/courier-prime": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "@fontsource/ibm-plex-sans": "^6.0.0",
+    "@fontsource/oswald": "^6.0.0",
+    "@fontsource/share-tech-mono": "^6.0.0",
+    "@fontsource/special-elite": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "playwright": "^1.63.0",
+    "resedit": "^3.1.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "config": {
+    "electron": "45.8.2"
+  }
+}

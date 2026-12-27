@@ -1,0 +1,28 @@
+{
+ "items": {
+  "suitcase": { "name": "Suitcase", "category": "personal", "model": "suitcase", "story": true, "text": "Everything I own that did not fit in the boxes. The handle has been mended twice.", "back": "A luggage label: MORGAN, 1204, ASHFORD RESIDENCES." },
+  "key1204": { "name": "Key to 1204", "category": "keys", "model": "key", "story": true, "text": "Brass, heavier than it looks. The paper tag says 1204.", "back": "Stamped into the bow: A-27." },
+  "passB1": { "name": "Basement pass", "category": "keys", "model": "pass", "story": true, "text": "Marcus Shaw's own pass for level B1.", "back": "In marker: ASK ME FIRST. - M.S." },
+  "lobby83": { "name": "Lobby, 1983", "category": "photographs", "model": "photo:lobby83", "text": "A colour print of the reception lobby. Green tile, brass lamps, orange seats.", "back": "Autumn 1983. For the survey file." },
+  "lobby26": { "name": "Lobby, 2026", "category": "photographs", "model": "photo:lobby26", "text": "Thomas took this one last month from the same spot.", "back": "T.V., October 2026. She said she was happy to wait." },
+  "lobbyboth": { "name": "The same woman", "category": "photographs", "model": "photo:lobby83", "text": "Held together against the light, the two prints line up. Forty-three years, and her pen is on the same line of the same page.", "back": "Two backs, taped together. Autumn 1983. October 2026." },
+  "tapes": { "name": "Three reels", "category": "recordings", "model": "reel", "story": true, "text": "Recordings of the three carriers Evelyn's receiver picks up.", "back": "91.3 / 97.9 / 104.2, in pencil." },
+  "laser": { "name": "Laser measure", "category": "components", "model": "laser", "story": true, "text": "A builder's laser measure. It has been waiting under a lamp in a room full of mirrors.", "back": "Property of R. Ashford, Survey. The battery date says 2031." },
+  "frag_a": { "name": "Plan fragment A", "category": "components", "model": "frag", "story": true, "text": "From Thomas's drawing table. Part of a roof line.", "back": "Blank, apart from a tea stain." },
+  "frag_b": { "name": "Plan fragment B", "category": "components", "model": "frag", "story": true, "text": "From the mirror room. Dotted lines above a twelfth floor.", "back": "Pencil: 'She has drawn the furniture in.'" },
+  "frag_c": { "name": "Plan fragment C", "category": "components", "model": "frag", "story": true, "text": "From Clara's table. The middle floors.", "back": "Blank." },
+  "frag_d": { "name": "Plan fragment D", "category": "components", "model": "frag", "story": true, "text": "From the bench on the staircase. The middle floors again, the other half.", "back": "A boot print." },
+  "frag_e": { "name": "Plan fragment E", "category": "components", "model": "frag", "story": true, "text": "From Clara's table. The ground, and what is under it.", "back": "'B3' and an arrow pointing down." },
+  "frag_f": { "name": "Plan fragment F", "category": "components", "model": "frag", "story": true, "text": "Arthur used it to stop his table from wobbling. The title block.", "back": "Folded eight times, with the ring of a teacup." },
+  "blueprint": { "name": "The original section", "category": "documents", "model": "frag", "story": true, "doc": "blueprint", "text": "The whole building, before anybody corrected it: twelve floors, a dotted thirteenth, and three levels underneath.", "back": "Dr H. Ward, 1978." },
+  "badge": { "name": "Clara's badge", "category": "keys", "model": "badge", "story": true, "text": "ASHFORD INSTITUTE. C. BENNETT, Research assistant. PB-0447.", "back": "In biro: 'If found, please return to the living.'" },
+  "letter": { "name": "Helen's letter", "category": "documents", "model": "letter", "story": true, "doc": "letter", "text": "The letter from mailbox 1206, unopened since 1983.", "back": "Addressed to C. Bennett. No stamp." },
+  "watch": { "name": "Arthur's pocket watch", "category": "personal", "model": "watch", "story": true, "doc": "watch", "text": "Silver, and running.", "back": "Engraved: 'A.B. Mind the step. All my Sundays, M.'" },
+  "chessphoto": { "name": "Photograph from the chess table", "category": "photographs", "model": "photo:chess", "story": true, "doc": "chessphoto", "text": "Arthur and his wife over the same board.", "back": "'She let me look for the answer. She never told me it.'" },
+  "broadcast": { "name": "Channel 13", "category": "recordings", "model": "reel", "story": true, "doc": "broadcast", "text": "What the aerial brought in: the lobby, in colour, full of people.", "back": "No label. The reel is warm." },
+  "song": { "name": "Five notes", "category": "recordings", "model": "reel", "story": true, "doc": "song", "text": "The lift's chime, played back to the wall, and the wall's answer.", "back": "Daniel's handwriting: 'Building hum, take 14.'" }
+ },
+ "recipes": [
+  { "a": "lobby83", "b": "lobby26", "gives": "lobbyboth", "text": "They line up. Everything in the room has been replaced, except the person in it." }
+ ]
+}

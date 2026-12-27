@@ -1,0 +1,360 @@
+## buzzer | eleanor | |
+a eleanor warm: Ashford Residences. Do come in out of the rain. It's open.
+## eleanor_intro | eleanor | chapter==1 && !met.eleanor |
+a eleanor warm: Good evening. You must be {fullName}. Twelve-oh-four. I have been expecting you since... well. Since this morning, I suppose.
+* The traffic was awful. And then the rain. {-> b1}
+* Since this morning? {-> b2}
+b1 eleanor: It always rains on moving days. I've stopped being surprised by it. {-> c}
+b2 eleanor nervous: It feels longer. It always feels longer in here. {-> c}
+c eleanor: Your keys are ready. That is, they're here. The cleaner tipped the whole tray over this afternoon, and I'm afraid the tags no longer mean very much. {set met.eleanor}
+d eleanor: Every key has a code stamped on the back. The same code is on your mailbox, through the arch, and in my register. Match the code, and you have your door.
+e eleanor: Twelve floors, eight flats to a floor. Nothing complicated. The building likes things to be in their place.
+* How long have you worked here? {-> f}
+* I'll find the right key. Thank you. {end}
+f eleanor think: Oh, years. The tiles were green when I started. Lovely cold green. Listen to me. You'll want to get out of those wet things. {end}
+## eleanor_key | eleanor | chapter==1 && !puzzle.P01 | repeat
+a eleanor: The code on the back of the key, on the mailbox and in the register. All three agree about Twelve-oh-four. They always have.
+## eleanor_go | eleanor | chapter==1 | repeat
+a eleanor warm: Floor Twelve, turn left out of the lift, last door but nobody's. Sleep well, {name}.
+## marcus_lobby | marcus | chapter==1 && !met.marcus |
+a marcus: Evening. Shaw, security. If you lose something, it's me. If you hear something, it's pipes. {set met.marcus}
+* Do the pipes make a lot of noise? {-> b}
+* Good to know. {-> c}
+b marcus: Around three in the morning, they do. Old building on top of an older one. The cellars go down further than anybody's got keys for.
+c marcus: My door's the one marked Security. Tonight I'm up to my neck in cameras that won't stay in order, so come and see me tomorrow.
+## marcus_l2 | marcus | chapter==1 | repeat
+a marcus: Tomorrow. Once I've worked out what Camera Six thinks it's looking at.
+## evelyn_lift | evelyn | chapter==1 && !met.evelyn |
+a evelyn: Sorry, nearly done. Evelyn Park. I look after anything here that moves. New controller, new wiring, same old shaft. {set met.evelyn}
+* Is it safe to ride? {-> b}
+* What was wrong with it? {-> c}
+b evelyn: Safer than it's been in forty years. I've ridden it all day. It's only the... no. It's fine. {-> d}
+c evelyn think: Nothing was wrong. It counted one landing too many. Every time I levelled it, it told me there were thirteen. {-> d}
+d evelyn: I traced it to a dead circuit somebody had cut off by hand. I joined it back up. It has behaved itself ever since. {set heard.circuit}
+e evelyn: I'm recalibrating tonight, three till half past. If you hear it moving on its own, that's me. Well. That's the lift.
+## evelyn_l2 | evelyn | chapter==1 | repeat
+a evelyn: Go on up, it won't bite. I've just this minute told it not to.
+## daniel_intro | daniel | chapter==1 && c1.knock |
+a daniel warm: Hi. Sorry. I heard boxes, so I thought, either burglars with very good taste, or a neighbour. Daniel. Twelve-oh-three.
+* I'm {name}. Moving in, not burgling. {-> b1}
+* It's late, Daniel. {-> b2}
+b1 daniel warm: {name}. Good. It'll be nice to have somebody on the other side of that wall. {-> c}
+b2 daniel: It is. It's always late up here, have you noticed? I'll be quick. {-> c}
+c daniel: Twelve-oh-four has been empty as long as I've lived here. Five years. But I record music, I listen to walls for a living, and that flat isn't quiet.
+d daniel nervous: Furniture. Somebody moving furniture, very carefully, at about ten past three.
+* Through the ceiling? {-> e}
+* Old buildings creak. {-> f}
+e daniel nervous: That's what I thought. Above us. And then I remembered we're on the top floor. {-> g}
+f daniel: They do. They don't usually put a sofa back where it was. {-> g}
+g daniel warm: Anyway. Welcome. If you ever want coffee, or a witness, knock. {set met.daniel, c1.daniel}
+## intercom_notice | evelyn | |
+a evelyn: Good evening, residents. This is Evelyn Park with a maintenance notice. The lift will be recalibrated tonight, between three o'clock and half past three.
+b evelyn: Please do not use it during that time. If the doors open on your floor by themselves, that is expected. Please do not get in. Thank you, and good night.
+## helen_phone | helen | |
+a helen: Is this recording? Good. This is Doctor Helen Ward. It is the thirteenth of November, nineteen eighty-three, and it is ten past three in the morning.
+b helen: If this telephone is ringing, then the copy is complete enough to have a telephone in it. That is rather wonderful. It also means that somebody has reconnected the power.
+c helen: You are standing in Floor Thirteen. It isn't above Floor Twelve. It is Floor Twelve, remembered by a machine. Please don't be frightened of it. It is trying very hard to get everything right.
+d helen: The lift will have lost its place. Take it back through its last journey, in the order that journey was made, and it will remember where you came from.
+e helen nervous: And please, whoever you are. Don't switch us off. Not again. {ev phone}
+## marcus_cctv | marcus | chapter==3 && !c3.cctv |
+a marcus: You look like I feel. Sit down. No, don't sit down, that one's broken. What happened?
+* The lift took me to a thirteenth floor. {-> b1}
+* Did anything strange show up on the cameras last night? {-> b2}
+b1 marcus: There isn't one. I've counted them from the pavement. {-> c}
+b2 marcus think: Funny you should ask. {-> c}
+c marcus: All my recordings from last night are out of order. Every one. The time stamps have come loose, and you're in most of them.
+d marcus: Put them in the order they happened. You know your own evening better than I do. Then one of us can explain the last one. {set c3.cctv}
+## marcus_wait | marcus | chapter==3 && !puzzle.P03 | repeat
+a marcus: The recordings are on the desk. Look for the clocks. Look at what you're carrying.
+## marcus_after | marcus | puzzle.P03 && !pass.b1 |
+a marcus nervous: So. Quarter past three, you're in the lift. Twenty past three, you're in the basement, walking into the archive.
+* I was never in the basement. {-> b}
+* That isn't me. {-> c}
+b marcus: I believe you. I've watched it nine times. You don't open the door, for one thing. {-> d}
+c marcus nervous: Same coat. Same walk. It even looks up at the camera, the way people do when they know it's there. {-> d}
+d marcus: Here's my pass for the basement. Evelyn's in the workshop, and old Vale's in his archive. He's been telling me for years that this building doesn't add up. I'd like somebody else to hear it for once. {set pass.b1}
+e marcus: And for the record, since you're writing everything down. Twelve floors. LED lights in the lobby, buttons in the lift. I have walked every landing. Twelve. {ev st_marcus}
+## marcus_idle | marcus | | repeat
+a marcus: I've stopped the tapes. It didn't stop the tapes.
+## eleanor_ch3 | eleanor | chapter>=3 && chapter<6 && !evidence.st_eleanor |
+a eleanor warm: Good evening, {name}. You slept. That's good. It's evening again already.
+* Eleanor, what do you remember about this lobby? {-> b}
+* Did you see anybody last night? {-> c}
+b eleanor warm: It's very smart, isn't it. Green tile up to the shoulder, and the lift attendant in his brown coat, saying good morning to everyone as though he'd thought of it himself. {-> d}
+c eleanor: Only Mr Bell, going up. He always tips his hat to the lift attendant. He must be eighty, and he still won't take the chair I offer him. {-> d}
+d eleanor think: I do wish they'd mend the heating. These green tiles hold the cold. I go home at six, you know. I must do. I can't think when I last...
+e eleanor warm: Was there something you needed? {ev st_eleanor}
+## eleanor_idle | eleanor | chapter<6 | repeat
+a eleanor warm: Mind the floor, {name}. They've only just done the green tiles.
+## evelyn_b1 | evelyn | chapter>=3 && !met.evelyn_b1 |
+a evelyn: Close the door, it's warmer. You're the one from Twelve-oh-four. You rode it last night, didn't you. At thirteen minutes past three.
+* You knew it would happen? {-> b}
+* What did you reconnect, Evelyn? {-> c}
+b evelyn nervous: I knew it moved. I was standing at the controller with my hands in my pockets, and it drove itself. {-> d}
+c evelyn: A supply line with a red tag. Circuit Thirteen. It goes straight down, past this floor, into a part of the building that isn't on any drawing I've been given. {-> d}
+d evelyn: Ever since, that old receiver has been picking up a voice. Not a station. A woman, reading notes. Three carriers, and the dial's out, so mind the label. {set met.evelyn_b1}
+e evelyn: You've got steadier hands than me. See if you can hold her still.
+## evelyn_radio | evelyn | puzzle.P05 && !lift13.day |
+a evelyn: Helen Ward. I know that name. It's on the inside of the lift motor room, scratched into the paint.
+b evelyn nervous: Should I cut it again? The circuit. I could have it off in a minute.
+* No. She asked us not to. {-> c} {set evelyn.keep}
+* Not until we understand what it's feeding. {-> c} {set evelyn.keep}
+* Be ready to. {-> d}
+c evelyn warm: That's what I hoped you'd say. The lift's happy to go to Thirteen now, any time of day, if you can call this day. I've left the button lit. {set lift13.day} {end}
+d evelyn: I'll keep the pliers by the bed, then. The lift's happy to go to Thirteen now. I've left the button lit. {set lift13.day} {end}
+## evelyn_wait | evelyn | chapter==3 && !puzzle.P05 | repeat
+a evelyn: The log's pinned up by the bench. True carriers on the paper, and the dial reads one and a half low.
+## evelyn_idle | evelyn | | repeat
+a evelyn: Every time I measure the shaft it's a different length. I've stopped measuring the shaft.
+## tape1 | helen | |
+a helen: Laboratory note. A building is not walls. It is the sum of the small decisions people make about where to put a chair.
+b helen: PALISADE does not photograph a room. It surveys it, for as long as anybody lives there, until it knows the room well enough to put it back. {ev tape1}
+## tape2 | clara | |
+a clara: Clara Bennett, night desk. Doctor Ward wants the whole of Floor Twelve in one run. Every flat, every drawer, every person asleep.
+b clara nervous: I asked her what happens to the people. She said, nothing happens to them. That's the point. Nothing happens to them ever again. {ev tape2}
+## tape3 | helen | |
+a helen: Ninety-seven per cent. The lamps are dimming. If the supply fails now, the run will not stop, Clara. It will only wait.
+b helen warm: The lift reads thirteen. Isn't that marvellous. Thirteen. {ev tape3}
+## thomas_intro | thomas | chapter>=3 && !met.thomas |
+a thomas warm: Ah. A visitor who knocks. Thomas Vale. I look after the paper version of this building. It's much better behaved than the real one. {set met.thomas}
+* How many floors does it have, on paper? {-> b}
+* Have you ever heard of Project PALISADE? {-> c}
+b thomas: Twelve, on the drawings they want me to show people. Thirteen, on a drawing from nineteen eighty-three that has been corrected with a razor blade. {-> d}
+c thomas think: I have heard of the gap where it used to be filed. A metre and a half of empty shelf. You don't clear a shelf that thoroughly unless it mattered. {-> d}
+d thomas: On the light box there are two photographs of our lobby. One from the autumn of nineteen eighty-three, one I took last month. I've stared at them so long I no longer see them. Would you look for me?
+e thomas nervous: Find what has changed. And then tell me what hasn't, because that's the part that keeps me down here at night.
+## thomas_photo | thomas | puzzle.P04 && !evidence.st_thomas |
+a thomas nervous: You saw her. The receptionist. Forty-three years, and the same woman, in the same place, with the same pen.
+* There must be an explanation. {-> b}
+* Does Eleanor know? {-> c}
+b thomas: There is. I just don't care for it. {-> d}
+c thomas sad: I asked her once when she'd started here. She told me, and then she asked me whether I'd like to see the tiles. {-> d}
+d thomas: For your notebook. I was hired in twenty eleven. The corridor carpets were already blue, the lobby was already oak, and there has never been a lift attendant in my time. I'd swear to that in any court. {ev st_thomas}
+e thomas: There's an obituary on the microfilm you should read, and a plan with a floor cut out of it. Then ask Arthur Bell in Twelve-oh-seven how he's keeping. If you can find him.
+## thomas_wait | thomas | chapter==3 && !puzzle.P04 | repeat
+a thomas: Five differences, I make it. The light box is on my desk. Take your time. The building has.
+## thomas_blue | thomas | puzzle.P11 && !c4.thomas |
+a thomas nervous: Good Lord. That isn't a cellar. That's another building, holding ours up. {set c4.thomas}
+b thomas: Level B3. Reception, offices, an observation room, and that great square thing in the middle. Reconstruction Chamber. And look at the top. They've drawn Floor Thirteen in a dotted line, and they've put the furniture in.
+c thomas: Take the drawing to the lift. I'd come with you, but somebody ought to stay up here who can say where you went.
+## thomas_frag | thomas | chapter==4 && !puzzle.P11 | repeat
+a thomas: I left my piece of the first plan on the drawing table. There ought to be six in all. Paper gets about more than people think.
+## thomas_idle | thomas | | repeat
+a thomas: The shelves are longer than they were this morning. I've labelled them anyway.
+## arthur_intro | arthur | !met.arthur |
+a arthur warm: Come in, come in. Mind the paint, it's barely dry. You'll be the new one from along the corridor. {set met.arthur}
+* Mr Bell? Arthur Bell? {-> b}
+* What year is it, Mr Bell? {-> c}
+b arthur warm: Guilty. Joiner, retired. I hung half the doors in this building, and then I moved in behind one. {-> d}
+c arthur: Eighty-three, last I looked. They do ask you the oddest things these days. There was a lady round with a clipboard, asked me where I keep my slippers. {-> d}
+d arthur: Thirteenth floor. Best view in the house. Lovely brown carpet. The attendant in the lift always says it the same way. Thirteen, sir, mind the step. {ev st_arthur}
+* There was only ever a twelfth floor. {-> e}
+* Do you ever go out, Mr Bell? {-> f}
+e arthur think: Is that so. Well. I've got a kettle and a window. A man can be in the wrong place and still be comfortable. {-> g}
+f arthur sad: I keep meaning to. I get as far as the lift, and then I find I've sat down again. The tea never goes cold, you know. I've been meaning to mention it to somebody. {-> g}
+g arthur warm: Now then. I've had the same chess problem on that table since Sunday. White to play, and win in one. My wife would have had it by now. And if you pass the wash-house, I left my watch in the pocket of something. Oh, and have that paper from under the table leg. It's a drawing of something. I don't know what.
+## arthur_watch | arthur | mem.watch && !arthur.watch |
+a arthur sad: That's my watch. I left it in the wash-house. It was stopped when I lost it, and look. It's going. {set arthur.watch}
+b arthur warm: You keep it. I've no use for a thing that moves.
+## arthur_chess | arthur | mem.chess && !arthur.chess |
+a arthur warm: Queen to the king's front door. Of course it is. She always said I protected everything except the one square that mattered. {set arthur.chess}
+## arthur_idle | arthur | | repeat
+a arthur warm: Still raining? It was raining on Sunday. I believe it's still Sunday.
+## daniel_altered | daniel | chapter==3 && !evidence.st_daniel |
+a daniel nervous: Sorry, do I... no. You're Twelve-oh-four. Of course you are. I've been a bit foggy.
+* What happened to your studio, Daniel? {-> b}
+* How long have you lived here? {-> c}
+b daniel think: What studio? I've had this place just as it is since ninety-eight. They were laying the blue carpet the week I came. I remember the glue. {-> d}
+c daniel think: Since ninety-eight. No. Since... there was a blue carpet. New. The smell of glue. That's mine, isn't it? That's my memory? {-> d}
+d daniel nervous: There's a letter on the table with my name on it, and it says twenty twenty-one. I've read it nine times. I can't make it be about me. {ev st_daniel}
+* Play me something. You're a musician. {-> e} {set daniel.anchor}
+* Rest. I'll find out what this is. {-> f}
+e daniel think: I don't... hm. Hm hm, hm. That's the lift. That's the tune the lift plays. Why do I know that, and not my own mother's telephone number? {-> g}
+f daniel nervous: Right. Yes. Leave the door open, would you? I don't want to be in a room by myself that isn't sure about me. {-> g}
+g daniel: Thank you, {name}. It is {name}, isn't it?
+## daniel_back | daniel | chapter>=4 && chapter<6 && !daniel.back |
+a daniel warm: It's back. The desk, the keyboard, all of it. I woke up and I was me. Mostly me. {set daniel.back}
+b daniel: I recorded the lift, you know. That little tune when the doors open. Five notes. Play it on the keyboard, if you like. I swear the wall joins in.
+## daniel_idle | daniel | | repeat
+a daniel: If I start talking about carpet again, just say the year. Any year. This one, ideally.
+## evelyn_call | evelyn | |
+a evelyn: {name}, it's Evelyn. The lift's locked itself out, I can't get it past Twelve. You'll have to use the stairs.
+b evelyn nervous: One thing. I counted them this afternoon, going down. I've been going down for twenty minutes. There are lamps in the middle of the well, and a notice about them. Read the lamps, not the numbers. {set stairs.open}
+## clara_intro | clara | !met.clara |
+a clara nervous: Don't touch the lamp. Don't touch anything, just for a moment. Let it get used to you.
+b clara: You came through the wall. Nobody has come through the wall since nineteen eighty-nine. {set met.clara}
+* You're Clara Bennett. {-> c}
+* This flat isn't on any plan. {-> d}
+c clara think: I was. I am. I took this flat so that I could keep an eye on it, and then one morning the door was wallpaper. {-> e}
+d clara: No. They took it off the plans, and the building believes its plans. That's the whole trouble with it. {-> e}
+e clara: Helen isn't dead, you know. The run stopped at ninety-seven per cent with her inside it. She's the other three. She has been about to finish a sentence for forty-three years.
+* And what am I? I've seen my own reflection come in late. {-> f}
+* How do we stop it? {-> g}
+f clara sad: Late. Yes. That isn't a reflection. That's the next one being drawn. It has been surveying you since you turned your key. {-> h}
+g clara nervous: Stop it? They stopped it once. This is what stopping it looks like. {-> h}
+h clara: I can't think in here. The clocks are all wrong, so the room won't hold still. Each one belongs to something that happened. Set them right, and I'll give you what I took from Helen's desk.
+* You can trust me, Clara. {-> i} {set clara.trust}
+* Just tell me what you took. {-> j}
+i clara warm: That's what I'm afraid of. All right. The clocks first. {end}
+j clara: When the clocks are right. Not before. {end}
+## clara_after | clara | puzzle.P06 && !clara.after |
+a clara warm: Oh. Listen to that. They're ticking together. I'd forgotten it was a nice room. {set clara.after}
+b clara: Take what's on the table. Two pieces of the first plan, from before anybody corrected it. Thomas has one, I expect, and there were others. Put them together on a proper drawing table.
+c clara think: There are three levels under this building. The lift knows the way. It only wants to be shown the drawing.
+* Come with me. {-> d} {set clara.trust}
+* Will you be all right here? {-> e}
+d clara sad: I've tried the door. It's wallpaper again by the time I reach it. But thank you. Nobody has asked. {end}
+e clara warm: I've a kettle, and a clock that's right. That's two more things than yesterday. {end}
+## clara_wait | clara | !puzzle.P06 | repeat
+a clara: The Opening is on the plaque outside. The Sealing is in an order they thought nobody kept. The Run, you know. You were awake for it. And the last one is you, arriving.
+## clara_idle | clara | | repeat
+a clara warm: Listen. All four of them, together. It's the nicest sound I know.
+## thirteen_c5 | helen | |
+a helen: Ninety-seven point four. Ninety-seven point five. Oh, somebody has found the board.
+## playback | clara | |
+a clara nervous: Ninety-six. Helen, the supply's dropping. Okafor says we have a minute, perhaps less.
+b helen: Then we have a minute. Open the chamber door, please.
+c clara nervous: Nobody is meant to be inside during a run.
+d helen warm: Somebody has to show it what a person is for, Clara. It has the chairs. It doesn't know why they face each other.
+e clara nervous: Ninety-seven. Helen. Helen, the lamps! {ev playback}
+## helen_echo | helen | c5.helen_echo && !c5.helen |
+a helen: There you are. You're very nearly on time.
+* Doctor Ward. Can you hear me? {-> b}
+* Are you a recording? {-> c}
+b helen warm: Most of you. You're at sixty per cent. I can hear the parts of you that have sat down. {-> d}
+c helen think: I was wondering the same about you. {-> d}
+d helen: The run has started again. It is finishing everything at once, because nobody ever told it which year to finish. Floor by floor, it will put them all in the same place.
+e helen nervous: You'll find your lobby a little crowded. Don't argue with it. Find out what happened, and in what order, and come up and tell it. It only wants to be told. {set c5.helen}
+* Why did you do this? {-> f}
+* How do I get you out? {-> g}
+f helen sad: My daughter's bedroom was knocked down in nineteen fifty-two, to widen a road. I only wanted to see whether the light would still come in the same way. {end}
+g helen: I'm not in. I'm unfinished. It's quite different. It's rather like being about to sneeze. {end}
+## helen_echo2 | helen | c5.helen | repeat
+a helen: Go on up. I'll be here. I'm always just about to be here.
+## eleanor_merged | eleanor | chapter==6 && !c6.eleanor |
+a eleanor nervous: {name}. Thank goodness. There are two of everything. I've just said good morning to a gentleman who was on the ceiling.
+b eleanor nervous: And there's a photograph. Mr Vale left it on my desk. It's me. It says nineteen eighty-three. I'm wearing this jacket. I'm wearing it now.
+* You're part of the building's memory, Eleanor. You have been since that night. {-> c} {set eleanor.truth}
+* It's a trick of the light. Don't look at it. {-> d} {set eleanor.lie}
+c eleanor sad: Yes. I think I've known. I think that's why I never take my coat off the hook.
+e eleanor warm: I'd rather be told. Thank you. People are very kind to me, and never tell me anything. {-> f}
+d eleanor: A trick of the light. Yes. That's what it'll be. I'll put it in the drawer. {-> f}
+f eleanor: The door by the seats wasn't there this morning. It has your floor on it. I think it wants you to go home. I'd be careful. It's never been very good at corridors. {set c6.eleanor}
+## eleanor_m2 | eleanor | chapter>=6 | repeat
+a eleanor: The door by the seats, {name}. I'll mind the desk. I've always minded the desk.
+## daniel_roof | daniel | chapter==6 && !c6.daniel |
+a daniel: I came up for air. Look at it. Go on. Look at the city.
+b daniel nervous: It stops. Past the river, it just stops. It's all lines.
+* It never surveyed any further than you can see from here. {-> c}
+* Don't look at it. Look at me. {-> d} {set daniel.anchor}
+c daniel think: So that's the edge. That's as far as anybody ever looked out of a window. {-> e}
+d daniel warm: Right. You. You're here, you're wet, you're real. I'm Daniel Reed, I moved in in twenty twenty-one, and I owe you a coffee. {-> e}
+e daniel: Whatever you're going to do up there, {name}, do it for all of them. Not just the ones with a lease. {set c6.daniel}
+## daniel_r2 | daniel | chapter==6 | repeat
+a daniel: The lift comes up here now. Of course it does. Go home, {name}. Finish your board.
+## clara_choices | clara | |
+a clara: {name}? It's Clara. I'm in the wall between us, I think. You've done it. You've put it in order.
+b clara: Now it will listen to you. It needs one plan to finish. Give it today's, and everything that isn't today will go. Keep them all, and somebody has to stay and look after them.
+c clara nervous: Or you can pull the breaker. They did that last time.
+d clara warm: There is another way. Helen said it, and I didn't write it down, because I thought she was being sentimental. You don't have to choose a year. You have to tell it what the people were for. {if secret.ready}
+e clara: Floor Thirteen, {name}. The lift's waiting. It's being very polite about it. {set c6.choices}
+## helen_final | helen | puzzle.P15 && !c7.helen |
+a helen warm: Oh, look. A door, a clock, a wall, a picture, a window. That's a room. You've made it a room.
+b helen: It's ready to close. I'm afraid it has to be you who closes it. I've tried. I keep not quite reaching.
+* What happens to Eleanor? To Arthur? {-> c}
+* What happens to you? {-> d}
+c helen sad: In the plan of today, they aren't anywhere. In the plan of everything, they are always here. I never found a kinder way to put it. {-> e}
+d helen think: Three per cent of nothing, or three per cent of something. I've had a long time to be curious about it. {-> e}
+e helen: The console will do whatever you tell it. It always would have. That was the frightening part. {set c7.helen}
+## helen_f2 | helen | | repeat
+a helen: Whenever you're ready. I've got rather good at waiting.
+## end_restore | helen | |
+a helen warm: Today, then. That's a good year. It has you in it.
+b thomas: The directory lists twelve floors. I have checked it every morning this week.
+c marcus sad: The reception chair was empty on Saturday. Nobody can tell me who used to sit in it. I've left the lamp on anyway.
+d player: The mirror is on time now. Sometimes I stand in front of it and wait, just to be sure.
+## end_preserve | helen | |
+a helen warm: All of them, then. You'll want a kettle.
+b eleanor warm: Good evening, {name}. Green tiles today. Isn't that nice.
+c arthur warm: Thirteen. Mind the step.
+d player: I keep the keys. I wind the clocks. Every morning I count the floors, and every morning the building counts me.
+## end_cut | helen | |
+a helen nervous: No. Please. It won't stop. It will only wait.
+b evelyn nervous: Power's back. Everything's exactly where it was. That's what worries me.
+c eleanor warm: Good evening. You must be the new one for Twelve-oh-four. I have been expecting you.
+d player: Twelve storeys, nineteen seventy-nine. It looked smaller in the drawings.
+## end_complete | helen | |
+a helen: Ninety-eight. Ninety-nine. Oh. So that's what the chairs were for.
+b clara warm: Helen? You're forty-three years late for tea.
+c eleanor warm: I took my coat off the hook. It fits.
+d arthur warm: The tea's gone cold. Would you believe it. Stone cold.
+e player: The directory says thirteen floors now. My reflection is exactly on time. It blinked first, though. I'm almost sure it blinked first.
+## say | player | |
+start player: Ashford Residences. Twelve storeys, nineteen seventy-nine. It looked smaller in the drawings.
+case player: That's everything I own, minus the boxes.
+key player: A twenty-seven. That's the one.
+wrong player: No. That isn't it.
+home player: Twelve-oh-four. Home. Give or take some furniture.
+unpacked player: There. Now it looks like somebody lives here.
+notyet player: Not yet. There's something I have to do first.
+sleep player: I'll close my eyes for a minute.
+wake player: Thirteen minutes past three. That was the lift.
+button player: That button wasn't there this evening.
+c13 player: This is my corridor. It's my corridor, and it's wrong.
+fits player: My key fits.
+alt player: Same walls. Same windows. Somebody else's life.
+cal player: November, nineteen eighty-three. The thirteenth is circled.
+photo13 player: This was my photograph. That isn't my family.
+mirror player: It's late. My reflection is late.
+clock13 player: It's running backwards.
+tvback player: The time is counting down. The footage is running backwards.
+loop player: I pressed twelve. This isn't twelve.
+back player: Blue carpet. Thank God. Blue carpet.
+evening player: It's evening again. I don't remember the morning.
+landing player: I've been on this landing before.
+stairok player: That door wasn't open before.
+exit1202 player: I went up all those stairs. This is my own corridor.
+numbers player: The wall says one thing, and the tape says another.
+wall player: There's a draught. There is a door behind this paper.
+b3 player: This was under us the whole time.
+reg player: Subject thirteen. Morgan.
+merge player: All of it. All at once.
+rule player: If the corridor is true, walk on. If anything has changed, turn back.
+roof player: The city isn't finished.
+final player: Floor Thirteen. For the last time, one way or another.
+noanswer player: No answer.
+dark player: I should use the torch.
+six player: Six floors that aren't there, and one that is.
+good player: Of course. That's how it fits together.
+lk_bell player: She's right there. That was rude of me.
+lk_paint1 player: A harbour at dusk. A lighthouse, three little boats.
+lk_paint1b player: The lighthouse. It was always there. I checked.
+lk_paint2 player: The same harbour. Somebody has taken the lighthouse out of it.
+lk_paint3 player: This building, at sunset. Every window is lit, and there are twelve rows.
+lk_notice1 player: Recycling on Tuesdays. Lift works, tenth to the thirteenth. A lost cat called Minute.
+lk_notice2 player: The lost cat again. The date on it is November, nineteen eighty-three.
+lk_photo player: Mum, Dad and me, at the seaside. Everybody is squinting.
+lk_laptop player: My model of the building. I built it from the plans before I ever saw the place. Twelve floors.
+lk_laptop2 player: I never drew a thirteenth floor. The file says I saved it at thirteen minutes past three.
+lk_mirror player: I look tired. That's fair.
+lk_mirror3 player: It blinked. I didn't.
+lk_door player: Nobody answers.
+lk_door1202 player: Painted shut, and painted over again.
+lk_deskdrawer player: Empty, except for a pencil mark in the bottom. Thirteen oh four.
+lk_beddrawer player: Spare batteries. I'm glad I'm the kind of person who packs spare batteries.
+lk_cupboard player: Two mugs. I only own one mug.
+lk_locker player: A raincoat, a flask, and a counter, the kind you click. It says twelve.
+lk_belldrawer player: Birthday cards. All of them for the same birthday.
+lk_photos1207 player: A wedding, and a boy with a kite. The glass is warm.
+lk_clock1207 player: It says thirteen minutes past three. The pendulum isn't moving.
+lk_theodolite player: It's pointed at the middle of my own living room.
+lk_musicbox player: Five notes. The same five notes the lift plays.
+lk_model player: Thirteen floors. The top one is glass.
+lk_jars player: Plaster, dust, a scrap of wallpaper. Each one is labelled with a flat, and a name.
+lk_nursery player: A cot, a rocking horse, and stars on the ceiling. Nobody in the picture.
+lk_breaker player: Circuit thirteen. One pull and it would all go quiet. They thought so too.
+lk_phone13 player: No dialling tone. Just a room, listening.
+lk_stairs player: The service stairs. Locked.
+lk_quiet player: That sounded like furniture. Somebody being careful with it.
+lk_window player: Rain, and the whole city behind it.
+lk_empty player: Nothing there now.

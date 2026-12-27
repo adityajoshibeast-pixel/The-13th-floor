@@ -1,0 +1,6 @@
+[
+  { "protagonistId": "alex", "protagonistName": "Alex", "fullName": "Alex Morgan", "age": 28, "profession": "Architectural visualization specialist", "subjectPronoun": "he", "objectPronoun": "him", "possessivePronoun": "his", "voiceProfile": "am_michael", "characterModel": "alex", "animationProfile": "m", "eyeOffset": 0.0,
+    "biography": "Alex draws buildings that do not exist yet. Precise, dry, a little stubborn, he moved to Ashford Residences because the plans looked honest. He notices when a wall is four centimetres out." },
+  { "protagonistId": "amelia", "protagonistName": "Amelia", "fullName": "Amelia Morgan", "age": 28, "profession": "Architectural visualization specialist", "subjectPronoun": "she", "objectPronoun": "her", "possessivePronoun": "her", "voiceProfile": "af_heart", "characterModel": "amelia", "animationProfile": "f", "eyeOffset": 0.0,
+    "biography": "Amelia rebuilds lost places from old photographs for a living. Curious, warm, quietly fearless, she took Apartment 1204 for the light. She remembers rooms the way other people remember faces." }
+]

@@ -1,0 +1,2327 @@
+{
+ "buzzer": {
+  "id": "buzzer",
+  "npc": "eleanor",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Ashford Residences. Do come in out of the rain. It's open.",
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_intro": {
+  "id": "eleanor_intro",
+  "npc": "eleanor",
+  "conditions": "chapter==1 && !met.eleanor",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Good evening. You must be {fullName}. Twelve-oh-four. I have been expecting you since... well. Since this morning, I suppose.",
+    "responses": [
+     {
+      "text": "The traffic was awful. And then the rain.",
+      "nextNode": "b1"
+     },
+     {
+      "text": "Since this morning?",
+      "nextNode": "b2"
+     }
+    ]
+   },
+   {
+    "id": "b1",
+    "speaker": "eleanor",
+    "text": "It always rains on moving days. I've stopped being surprised by it.",
+    "nextNode": "c"
+   },
+   {
+    "id": "b2",
+    "speaker": "eleanor",
+    "mood": "nervous",
+    "text": "It feels longer. It always feels longer in here.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "eleanor",
+    "text": "Your keys are ready. That is, they're here. The cleaner tipped the whole tray over this afternoon, and I'm afraid the tags no longer mean very much.",
+    "worldStateChanges": {
+     "met.eleanor": true
+    },
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "eleanor",
+    "text": "Every key has a code stamped on the back. The same code is on your mailbox, through the arch, and in my register. Match the code, and you have your door.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "eleanor",
+    "text": "Twelve floors, eight flats to a floor. Nothing complicated. The building likes things to be in their place.",
+    "responses": [
+     {
+      "text": "How long have you worked here?",
+      "nextNode": "f"
+     },
+     {
+      "text": "I'll find the right key. Thank you.",
+      "nextNode": null
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "speaker": "eleanor",
+    "mood": "think",
+    "text": "Oh, years. The tiles were green when I started. Lovely cold green. Listen to me. You'll want to get out of those wet things.",
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_key": {
+  "id": "eleanor_key",
+  "npc": "eleanor",
+  "conditions": "chapter==1 && !puzzle.P01",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "text": "The code on the back of the key, on the mailbox and in the register. All three agree about Twelve-oh-four. They always have.",
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_go": {
+  "id": "eleanor_go",
+  "npc": "eleanor",
+  "conditions": "chapter==1",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Floor Twelve, turn left out of the lift, last door but nobody's. Sleep well, {name}.",
+    "nextNode": null
+   }
+  ]
+ },
+ "marcus_lobby": {
+  "id": "marcus_lobby",
+  "npc": "marcus",
+  "conditions": "chapter==1 && !met.marcus",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "marcus",
+    "text": "Evening. Shaw, security. If you lose something, it's me. If you hear something, it's pipes.",
+    "worldStateChanges": {
+     "met.marcus": true
+    },
+    "responses": [
+     {
+      "text": "Do the pipes make a lot of noise?",
+      "nextNode": "b"
+     },
+     {
+      "text": "Good to know.",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "marcus",
+    "text": "Around three in the morning, they do. Old building on top of an older one. The cellars go down further than anybody's got keys for.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "marcus",
+    "text": "My door's the one marked Security. Tonight I'm up to my neck in cameras that won't stay in order, so come and see me tomorrow.",
+    "nextNode": null
+   }
+  ]
+ },
+ "marcus_l2": {
+  "id": "marcus_l2",
+  "npc": "marcus",
+  "conditions": "chapter==1",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "marcus",
+    "text": "Tomorrow. Once I've worked out what Camera Six thinks it's looking at.",
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_lift": {
+  "id": "evelyn_lift",
+  "npc": "evelyn",
+  "conditions": "chapter==1 && !met.evelyn",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "Sorry, nearly done. Evelyn Park. I look after anything here that moves. New controller, new wiring, same old shaft.",
+    "worldStateChanges": {
+     "met.evelyn": true
+    },
+    "responses": [
+     {
+      "text": "Is it safe to ride?",
+      "nextNode": "b"
+     },
+     {
+      "text": "What was wrong with it?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "evelyn",
+    "text": "Safer than it's been in forty years. I've ridden it all day. It's only the... no. It's fine.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "evelyn",
+    "mood": "think",
+    "text": "Nothing was wrong. It counted one landing too many. Every time I levelled it, it told me there were thirteen.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "evelyn",
+    "text": "I traced it to a dead circuit somebody had cut off by hand. I joined it back up. It has behaved itself ever since.",
+    "worldStateChanges": {
+     "heard.circuit": true
+    },
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "evelyn",
+    "text": "I'm recalibrating tonight, three till half past. If you hear it moving on its own, that's me. Well. That's the lift.",
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_l2": {
+  "id": "evelyn_l2",
+  "npc": "evelyn",
+  "conditions": "chapter==1",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "Go on up, it won't bite. I've just this minute told it not to.",
+    "nextNode": null
+   }
+  ]
+ },
+ "daniel_intro": {
+  "id": "daniel_intro",
+  "npc": "daniel",
+  "conditions": "chapter==1 && c1.knock",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "daniel",
+    "mood": "warm",
+    "text": "Hi. Sorry. I heard boxes, so I thought, either burglars with very good taste, or a neighbour. Daniel. Twelve-oh-three.",
+    "responses": [
+     {
+      "text": "I'm {name}. Moving in, not burgling.",
+      "nextNode": "b1"
+     },
+     {
+      "text": "It's late, Daniel.",
+      "nextNode": "b2"
+     }
+    ]
+   },
+   {
+    "id": "b1",
+    "speaker": "daniel",
+    "mood": "warm",
+    "text": "{name}. Good. It'll be nice to have somebody on the other side of that wall.",
+    "nextNode": "c"
+   },
+   {
+    "id": "b2",
+    "speaker": "daniel",
+    "text": "It is. It's always late up here, have you noticed? I'll be quick.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "daniel",
+    "text": "Twelve-oh-four has been empty as long as I've lived here. Five years. But I record music, I listen to walls for a living, and that flat isn't quiet.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "daniel",
+    "mood": "nervous",
+    "text": "Furniture. Somebody moving furniture, very carefully, at about ten past three.",
+    "responses": [
+     {
+      "text": "Through the ceiling?",
+      "nextNode": "e"
+     },
+     {
+      "text": "Old buildings creak.",
+      "nextNode": "f"
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "speaker": "daniel",
+    "mood": "nervous",
+    "text": "That's what I thought. Above us. And then I remembered we're on the top floor.",
+    "nextNode": "g"
+   },
+   {
+    "id": "f",
+    "speaker": "daniel",
+    "text": "They do. They don't usually put a sofa back where it was.",
+    "nextNode": "g"
+   },
+   {
+    "id": "g",
+    "speaker": "daniel",
+    "mood": "warm",
+    "text": "Anyway. Welcome. If you ever want coffee, or a witness, knock.",
+    "worldStateChanges": {
+     "met.daniel": true,
+     "c1.daniel": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "intercom_notice": {
+  "id": "intercom_notice",
+  "npc": "evelyn",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "Good evening, residents. This is Evelyn Park with a maintenance notice. The lift will be recalibrated tonight, between three o'clock and half past three.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "evelyn",
+    "text": "Please do not use it during that time. If the doors open on your floor by themselves, that is expected. Please do not get in. Thank you, and good night.",
+    "nextNode": null
+   }
+  ]
+ },
+ "helen_phone": {
+  "id": "helen_phone",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Is this recording? Good. This is Doctor Helen Ward. It is the thirteenth of November, nineteen eighty-three, and it is ten past three in the morning.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "helen",
+    "text": "If this telephone is ringing, then the copy is complete enough to have a telephone in it. That is rather wonderful. It also means that somebody has reconnected the power.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "helen",
+    "text": "You are standing in Floor Thirteen. It isn't above Floor Twelve. It is Floor Twelve, remembered by a machine. Please don't be frightened of it. It is trying very hard to get everything right.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "helen",
+    "text": "The lift will have lost its place. Take it back through its last journey, in the order that journey was made, and it will remember where you came from.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "helen",
+    "mood": "nervous",
+    "text": "And please, whoever you are. Don't switch us off. Not again.",
+    "evidenceReward": "phone",
+    "nextNode": null
+   }
+  ]
+ },
+ "marcus_cctv": {
+  "id": "marcus_cctv",
+  "npc": "marcus",
+  "conditions": "chapter==3 && !c3.cctv",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "marcus",
+    "text": "You look like I feel. Sit down. No, don't sit down, that one's broken. What happened?",
+    "responses": [
+     {
+      "text": "The lift took me to a thirteenth floor.",
+      "nextNode": "b1"
+     },
+     {
+      "text": "Did anything strange show up on the cameras last night?",
+      "nextNode": "b2"
+     }
+    ]
+   },
+   {
+    "id": "b1",
+    "speaker": "marcus",
+    "text": "There isn't one. I've counted them from the pavement.",
+    "nextNode": "c"
+   },
+   {
+    "id": "b2",
+    "speaker": "marcus",
+    "mood": "think",
+    "text": "Funny you should ask.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "marcus",
+    "text": "All my recordings from last night are out of order. Every one. The time stamps have come loose, and you're in most of them.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "marcus",
+    "text": "Put them in the order they happened. You know your own evening better than I do. Then one of us can explain the last one.",
+    "worldStateChanges": {
+     "c3.cctv": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "marcus_wait": {
+  "id": "marcus_wait",
+  "npc": "marcus",
+  "conditions": "chapter==3 && !puzzle.P03",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "marcus",
+    "text": "The recordings are on the desk. Look for the clocks. Look at what you're carrying.",
+    "nextNode": null
+   }
+  ]
+ },
+ "marcus_after": {
+  "id": "marcus_after",
+  "npc": "marcus",
+  "conditions": "puzzle.P03 && !pass.b1",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "marcus",
+    "mood": "nervous",
+    "text": "So. Quarter past three, you're in the lift. Twenty past three, you're in the basement, walking into the archive.",
+    "responses": [
+     {
+      "text": "I was never in the basement.",
+      "nextNode": "b"
+     },
+     {
+      "text": "That isn't me.",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "marcus",
+    "text": "I believe you. I've watched it nine times. You don't open the door, for one thing.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "marcus",
+    "mood": "nervous",
+    "text": "Same coat. Same walk. It even looks up at the camera, the way people do when they know it's there.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "marcus",
+    "text": "Here's my pass for the basement. Evelyn's in the workshop, and old Vale's in his archive. He's been telling me for years that this building doesn't add up. I'd like somebody else to hear it for once.",
+    "worldStateChanges": {
+     "pass.b1": true
+    },
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "marcus",
+    "text": "And for the record, since you're writing everything down. Twelve floors. LED lights in the lobby, buttons in the lift. I have walked every landing. Twelve.",
+    "evidenceReward": "st_marcus",
+    "nextNode": null
+   }
+  ]
+ },
+ "marcus_idle": {
+  "id": "marcus_idle",
+  "npc": "marcus",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "marcus",
+    "text": "I've stopped the tapes. It didn't stop the tapes.",
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_ch3": {
+  "id": "eleanor_ch3",
+  "npc": "eleanor",
+  "conditions": "chapter>=3 && chapter<6 && !evidence.st_eleanor",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Good evening, {name}. You slept. That's good. It's evening again already.",
+    "responses": [
+     {
+      "text": "Eleanor, what do you remember about this lobby?",
+      "nextNode": "b"
+     },
+     {
+      "text": "Did you see anybody last night?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "It's very smart, isn't it. Green tile up to the shoulder, and the lift attendant in his brown coat, saying good morning to everyone as though he'd thought of it himself.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "eleanor",
+    "text": "Only Mr Bell, going up. He always tips his hat to the lift attendant. He must be eighty, and he still won't take the chair I offer him.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "eleanor",
+    "mood": "think",
+    "text": "I do wish they'd mend the heating. These green tiles hold the cold. I go home at six, you know. I must do. I can't think when I last...",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Was there something you needed?",
+    "evidenceReward": "st_eleanor",
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_idle": {
+  "id": "eleanor_idle",
+  "npc": "eleanor",
+  "conditions": "chapter<6",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Mind the floor, {name}. They've only just done the green tiles.",
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_b1": {
+  "id": "evelyn_b1",
+  "npc": "evelyn",
+  "conditions": "chapter>=3 && !met.evelyn_b1",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "Close the door, it's warmer. You're the one from Twelve-oh-four. You rode it last night, didn't you. At thirteen minutes past three.",
+    "responses": [
+     {
+      "text": "You knew it would happen?",
+      "nextNode": "b"
+     },
+     {
+      "text": "What did you reconnect, Evelyn?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "evelyn",
+    "mood": "nervous",
+    "text": "I knew it moved. I was standing at the controller with my hands in my pockets, and it drove itself.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "evelyn",
+    "text": "A supply line with a red tag. Circuit Thirteen. It goes straight down, past this floor, into a part of the building that isn't on any drawing I've been given.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "evelyn",
+    "text": "Ever since, that old receiver has been picking up a voice. Not a station. A woman, reading notes. Three carriers, and the dial's out, so mind the label.",
+    "worldStateChanges": {
+     "met.evelyn_b1": true
+    },
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "evelyn",
+    "text": "You've got steadier hands than me. See if you can hold her still.",
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_radio": {
+  "id": "evelyn_radio",
+  "npc": "evelyn",
+  "conditions": "puzzle.P05 && !lift13.day",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "Helen Ward. I know that name. It's on the inside of the lift motor room, scratched into the paint.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "evelyn",
+    "mood": "nervous",
+    "text": "Should I cut it again? The circuit. I could have it off in a minute.",
+    "responses": [
+     {
+      "text": "No. She asked us not to.",
+      "nextNode": "c",
+      "worldStateChanges": {
+       "evelyn.keep": true
+      }
+     },
+     {
+      "text": "Not until we understand what it's feeding.",
+      "nextNode": "c",
+      "worldStateChanges": {
+       "evelyn.keep": true
+      }
+     },
+     {
+      "text": "Be ready to.",
+      "nextNode": "d"
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "speaker": "evelyn",
+    "mood": "warm",
+    "text": "That's what I hoped you'd say. The lift's happy to go to Thirteen now, any time of day, if you can call this day. I've left the button lit.",
+    "worldStateChanges": {
+     "lift13.day": true
+    },
+    "nextNode": null
+   },
+   {
+    "id": "d",
+    "speaker": "evelyn",
+    "text": "I'll keep the pliers by the bed, then. The lift's happy to go to Thirteen now. I've left the button lit.",
+    "worldStateChanges": {
+     "lift13.day": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_wait": {
+  "id": "evelyn_wait",
+  "npc": "evelyn",
+  "conditions": "chapter==3 && !puzzle.P05",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "The log's pinned up by the bench. True carriers on the paper, and the dial reads one and a half low.",
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_idle": {
+  "id": "evelyn_idle",
+  "npc": "evelyn",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "Every time I measure the shaft it's a different length. I've stopped measuring the shaft.",
+    "nextNode": null
+   }
+  ]
+ },
+ "tape1": {
+  "id": "tape1",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Laboratory note. A building is not walls. It is the sum of the small decisions people make about where to put a chair.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "helen",
+    "text": "PALISADE does not photograph a room. It surveys it, for as long as anybody lives there, until it knows the room well enough to put it back.",
+    "evidenceReward": "tape1",
+    "nextNode": null
+   }
+  ]
+ },
+ "tape2": {
+  "id": "tape2",
+  "npc": "clara",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "text": "Clara Bennett, night desk. Doctor Ward wants the whole of Floor Twelve in one run. Every flat, every drawer, every person asleep.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "I asked her what happens to the people. She said, nothing happens to them. That's the point. Nothing happens to them ever again.",
+    "evidenceReward": "tape2",
+    "nextNode": null
+   }
+  ]
+ },
+ "tape3": {
+  "id": "tape3",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Ninety-seven per cent. The lamps are dimming. If the supply fails now, the run will not stop, Clara. It will only wait.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "helen",
+    "mood": "warm",
+    "text": "The lift reads thirteen. Isn't that marvellous. Thirteen.",
+    "evidenceReward": "tape3",
+    "nextNode": null
+   }
+  ]
+ },
+ "thomas_intro": {
+  "id": "thomas_intro",
+  "npc": "thomas",
+  "conditions": "chapter>=3 && !met.thomas",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "thomas",
+    "mood": "warm",
+    "text": "Ah. A visitor who knocks. Thomas Vale. I look after the paper version of this building. It's much better behaved than the real one.",
+    "worldStateChanges": {
+     "met.thomas": true
+    },
+    "responses": [
+     {
+      "text": "How many floors does it have, on paper?",
+      "nextNode": "b"
+     },
+     {
+      "text": "Have you ever heard of Project PALISADE?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "thomas",
+    "text": "Twelve, on the drawings they want me to show people. Thirteen, on a drawing from nineteen eighty-three that has been corrected with a razor blade.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "thomas",
+    "mood": "think",
+    "text": "I have heard of the gap where it used to be filed. A metre and a half of empty shelf. You don't clear a shelf that thoroughly unless it mattered.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "thomas",
+    "text": "On the light box there are two photographs of our lobby. One from the autumn of nineteen eighty-three, one I took last month. I've stared at them so long I no longer see them. Would you look for me?",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "thomas",
+    "mood": "nervous",
+    "text": "Find what has changed. And then tell me what hasn't, because that's the part that keeps me down here at night.",
+    "nextNode": null
+   }
+  ]
+ },
+ "thomas_photo": {
+  "id": "thomas_photo",
+  "npc": "thomas",
+  "conditions": "puzzle.P04 && !evidence.st_thomas",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "thomas",
+    "mood": "nervous",
+    "text": "You saw her. The receptionist. Forty-three years, and the same woman, in the same place, with the same pen.",
+    "responses": [
+     {
+      "text": "There must be an explanation.",
+      "nextNode": "b"
+     },
+     {
+      "text": "Does Eleanor know?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "thomas",
+    "text": "There is. I just don't care for it.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "thomas",
+    "mood": "sad",
+    "text": "I asked her once when she'd started here. She told me, and then she asked me whether I'd like to see the tiles.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "thomas",
+    "text": "For your notebook. I was hired in twenty eleven. The corridor carpets were already blue, the lobby was already oak, and there has never been a lift attendant in my time. I'd swear to that in any court.",
+    "evidenceReward": "st_thomas",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "thomas",
+    "text": "There's an obituary on the microfilm you should read, and a plan with a floor cut out of it. Then ask Arthur Bell in Twelve-oh-seven how he's keeping. If you can find him.",
+    "nextNode": null
+   }
+  ]
+ },
+ "thomas_wait": {
+  "id": "thomas_wait",
+  "npc": "thomas",
+  "conditions": "chapter==3 && !puzzle.P04",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "thomas",
+    "text": "Five differences, I make it. The light box is on my desk. Take your time. The building has.",
+    "nextNode": null
+   }
+  ]
+ },
+ "thomas_blue": {
+  "id": "thomas_blue",
+  "npc": "thomas",
+  "conditions": "puzzle.P11 && !c4.thomas",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "thomas",
+    "mood": "nervous",
+    "text": "Good Lord. That isn't a cellar. That's another building, holding ours up.",
+    "worldStateChanges": {
+     "c4.thomas": true
+    },
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "thomas",
+    "text": "Level B3. Reception, offices, an observation room, and that great square thing in the middle. Reconstruction Chamber. And look at the top. They've drawn Floor Thirteen in a dotted line, and they've put the furniture in.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "thomas",
+    "text": "Take the drawing to the lift. I'd come with you, but somebody ought to stay up here who can say where you went.",
+    "nextNode": null
+   }
+  ]
+ },
+ "thomas_frag": {
+  "id": "thomas_frag",
+  "npc": "thomas",
+  "conditions": "chapter==4 && !puzzle.P11",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "thomas",
+    "text": "I left my piece of the first plan on the drawing table. There ought to be six in all. Paper gets about more than people think.",
+    "nextNode": null
+   }
+  ]
+ },
+ "thomas_idle": {
+  "id": "thomas_idle",
+  "npc": "thomas",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "thomas",
+    "text": "The shelves are longer than they were this morning. I've labelled them anyway.",
+    "nextNode": null
+   }
+  ]
+ },
+ "arthur_intro": {
+  "id": "arthur_intro",
+  "npc": "arthur",
+  "conditions": "!met.arthur",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "Come in, come in. Mind the paint, it's barely dry. You'll be the new one from along the corridor.",
+    "worldStateChanges": {
+     "met.arthur": true
+    },
+    "responses": [
+     {
+      "text": "Mr Bell? Arthur Bell?",
+      "nextNode": "b"
+     },
+     {
+      "text": "What year is it, Mr Bell?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "Guilty. Joiner, retired. I hung half the doors in this building, and then I moved in behind one.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "arthur",
+    "text": "Eighty-three, last I looked. They do ask you the oddest things these days. There was a lady round with a clipboard, asked me where I keep my slippers.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "arthur",
+    "text": "Thirteenth floor. Best view in the house. Lovely brown carpet. The attendant in the lift always says it the same way. Thirteen, sir, mind the step.",
+    "evidenceReward": "st_arthur",
+    "responses": [
+     {
+      "text": "There was only ever a twelfth floor.",
+      "nextNode": "e"
+     },
+     {
+      "text": "Do you ever go out, Mr Bell?",
+      "nextNode": "f"
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "speaker": "arthur",
+    "mood": "think",
+    "text": "Is that so. Well. I've got a kettle and a window. A man can be in the wrong place and still be comfortable.",
+    "nextNode": "g"
+   },
+   {
+    "id": "f",
+    "speaker": "arthur",
+    "mood": "sad",
+    "text": "I keep meaning to. I get as far as the lift, and then I find I've sat down again. The tea never goes cold, you know. I've been meaning to mention it to somebody.",
+    "nextNode": "g"
+   },
+   {
+    "id": "g",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "Now then. I've had the same chess problem on that table since Sunday. White to play, and win in one. My wife would have had it by now. And if you pass the wash-house, I left my watch in the pocket of something. Oh, and have that paper from under the table leg. It's a drawing of something. I don't know what.",
+    "nextNode": null
+   }
+  ]
+ },
+ "arthur_watch": {
+  "id": "arthur_watch",
+  "npc": "arthur",
+  "conditions": "mem.watch && !arthur.watch",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "arthur",
+    "mood": "sad",
+    "text": "That's my watch. I left it in the wash-house. It was stopped when I lost it, and look. It's going.",
+    "worldStateChanges": {
+     "arthur.watch": true
+    },
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "You keep it. I've no use for a thing that moves.",
+    "nextNode": null
+   }
+  ]
+ },
+ "arthur_chess": {
+  "id": "arthur_chess",
+  "npc": "arthur",
+  "conditions": "mem.chess && !arthur.chess",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "Queen to the king's front door. Of course it is. She always said I protected everything except the one square that mattered.",
+    "worldStateChanges": {
+     "arthur.chess": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "arthur_idle": {
+  "id": "arthur_idle",
+  "npc": "arthur",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "Still raining? It was raining on Sunday. I believe it's still Sunday.",
+    "nextNode": null
+   }
+  ]
+ },
+ "daniel_altered": {
+  "id": "daniel_altered",
+  "npc": "daniel",
+  "conditions": "chapter==3 && !evidence.st_daniel",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "daniel",
+    "mood": "nervous",
+    "text": "Sorry, do I... no. You're Twelve-oh-four. Of course you are. I've been a bit foggy.",
+    "responses": [
+     {
+      "text": "What happened to your studio, Daniel?",
+      "nextNode": "b"
+     },
+     {
+      "text": "How long have you lived here?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "daniel",
+    "mood": "think",
+    "text": "What studio? I've had this place just as it is since ninety-eight. They were laying the blue carpet the week I came. I remember the glue.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "daniel",
+    "mood": "think",
+    "text": "Since ninety-eight. No. Since... there was a blue carpet. New. The smell of glue. That's mine, isn't it? That's my memory?",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "daniel",
+    "mood": "nervous",
+    "text": "There's a letter on the table with my name on it, and it says twenty twenty-one. I've read it nine times. I can't make it be about me.",
+    "evidenceReward": "st_daniel",
+    "responses": [
+     {
+      "text": "Play me something. You're a musician.",
+      "nextNode": "e",
+      "worldStateChanges": {
+       "daniel.anchor": true
+      }
+     },
+     {
+      "text": "Rest. I'll find out what this is.",
+      "nextNode": "f"
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "speaker": "daniel",
+    "mood": "think",
+    "text": "I don't... hm. Hm hm, hm. That's the lift. That's the tune the lift plays. Why do I know that, and not my own mother's telephone number?",
+    "nextNode": "g"
+   },
+   {
+    "id": "f",
+    "speaker": "daniel",
+    "mood": "nervous",
+    "text": "Right. Yes. Leave the door open, would you? I don't want to be in a room by myself that isn't sure about me.",
+    "nextNode": "g"
+   },
+   {
+    "id": "g",
+    "speaker": "daniel",
+    "text": "Thank you, {name}. It is {name}, isn't it?",
+    "nextNode": null
+   }
+  ]
+ },
+ "daniel_back": {
+  "id": "daniel_back",
+  "npc": "daniel",
+  "conditions": "chapter>=4 && chapter<6 && !daniel.back",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "daniel",
+    "mood": "warm",
+    "text": "It's back. The desk, the keyboard, all of it. I woke up and I was me. Mostly me.",
+    "worldStateChanges": {
+     "daniel.back": true
+    },
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "daniel",
+    "text": "I recorded the lift, you know. That little tune when the doors open. Five notes. Play it on the keyboard, if you like. I swear the wall joins in.",
+    "nextNode": null
+   }
+  ]
+ },
+ "daniel_idle": {
+  "id": "daniel_idle",
+  "npc": "daniel",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "daniel",
+    "text": "If I start talking about carpet again, just say the year. Any year. This one, ideally.",
+    "nextNode": null
+   }
+  ]
+ },
+ "evelyn_call": {
+  "id": "evelyn_call",
+  "npc": "evelyn",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "evelyn",
+    "text": "{name}, it's Evelyn. The lift's locked itself out, I can't get it past Twelve. You'll have to use the stairs.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "evelyn",
+    "mood": "nervous",
+    "text": "One thing. I counted them this afternoon, going down. I've been going down for twenty minutes. There are lamps in the middle of the well, and a notice about them. Read the lamps, not the numbers.",
+    "worldStateChanges": {
+     "stairs.open": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "clara_intro": {
+  "id": "clara_intro",
+  "npc": "clara",
+  "conditions": "!met.clara",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "Don't touch the lamp. Don't touch anything, just for a moment. Let it get used to you.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "clara",
+    "text": "You came through the wall. Nobody has come through the wall since nineteen eighty-nine.",
+    "worldStateChanges": {
+     "met.clara": true
+    },
+    "responses": [
+     {
+      "text": "You're Clara Bennett.",
+      "nextNode": "c"
+     },
+     {
+      "text": "This flat isn't on any plan.",
+      "nextNode": "d"
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "speaker": "clara",
+    "mood": "think",
+    "text": "I was. I am. I took this flat so that I could keep an eye on it, and then one morning the door was wallpaper.",
+    "nextNode": "e"
+   },
+   {
+    "id": "d",
+    "speaker": "clara",
+    "text": "No. They took it off the plans, and the building believes its plans. That's the whole trouble with it.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "clara",
+    "text": "Helen isn't dead, you know. The run stopped at ninety-seven per cent with her inside it. She's the other three. She has been about to finish a sentence for forty-three years.",
+    "responses": [
+     {
+      "text": "And what am I? I've seen my own reflection come in late.",
+      "nextNode": "f"
+     },
+     {
+      "text": "How do we stop it?",
+      "nextNode": "g"
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "speaker": "clara",
+    "mood": "sad",
+    "text": "Late. Yes. That isn't a reflection. That's the next one being drawn. It has been surveying you since you turned your key.",
+    "nextNode": "h"
+   },
+   {
+    "id": "g",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "Stop it? They stopped it once. This is what stopping it looks like.",
+    "nextNode": "h"
+   },
+   {
+    "id": "h",
+    "speaker": "clara",
+    "text": "I can't think in here. The clocks are all wrong, so the room won't hold still. Each one belongs to something that happened. Set them right, and I'll give you what I took from Helen's desk.",
+    "responses": [
+     {
+      "text": "You can trust me, Clara.",
+      "nextNode": "i",
+      "worldStateChanges": {
+       "clara.trust": true
+      }
+     },
+     {
+      "text": "Just tell me what you took.",
+      "nextNode": "j"
+     }
+    ]
+   },
+   {
+    "id": "i",
+    "speaker": "clara",
+    "mood": "warm",
+    "text": "That's what I'm afraid of. All right. The clocks first.",
+    "nextNode": null
+   },
+   {
+    "id": "j",
+    "speaker": "clara",
+    "text": "When the clocks are right. Not before.",
+    "nextNode": null
+   }
+  ]
+ },
+ "clara_after": {
+  "id": "clara_after",
+  "npc": "clara",
+  "conditions": "puzzle.P06 && !clara.after",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "mood": "warm",
+    "text": "Oh. Listen to that. They're ticking together. I'd forgotten it was a nice room.",
+    "worldStateChanges": {
+     "clara.after": true
+    },
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "clara",
+    "text": "Take what's on the table. Two pieces of the first plan, from before anybody corrected it. Thomas has one, I expect, and there were others. Put them together on a proper drawing table.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "clara",
+    "mood": "think",
+    "text": "There are three levels under this building. The lift knows the way. It only wants to be shown the drawing.",
+    "responses": [
+     {
+      "text": "Come with me.",
+      "nextNode": "d",
+      "worldStateChanges": {
+       "clara.trust": true
+      }
+     },
+     {
+      "text": "Will you be all right here?",
+      "nextNode": "e"
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "speaker": "clara",
+    "mood": "sad",
+    "text": "I've tried the door. It's wallpaper again by the time I reach it. But thank you. Nobody has asked.",
+    "nextNode": null
+   },
+   {
+    "id": "e",
+    "speaker": "clara",
+    "mood": "warm",
+    "text": "I've a kettle, and a clock that's right. That's two more things than yesterday.",
+    "nextNode": null
+   }
+  ]
+ },
+ "clara_wait": {
+  "id": "clara_wait",
+  "npc": "clara",
+  "conditions": "!puzzle.P06",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "text": "The Opening is on the plaque outside. The Sealing is in an order they thought nobody kept. The Run, you know. You were awake for it. And the last one is you, arriving.",
+    "nextNode": null
+   }
+  ]
+ },
+ "clara_idle": {
+  "id": "clara_idle",
+  "npc": "clara",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "mood": "warm",
+    "text": "Listen. All four of them, together. It's the nicest sound I know.",
+    "nextNode": null
+   }
+  ]
+ },
+ "thirteen_c5": {
+  "id": "thirteen_c5",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Ninety-seven point four. Ninety-seven point five. Oh, somebody has found the board.",
+    "nextNode": null
+   }
+  ]
+ },
+ "playback": {
+  "id": "playback",
+  "npc": "clara",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "Ninety-six. Helen, the supply's dropping. Okafor says we have a minute, perhaps less.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "helen",
+    "text": "Then we have a minute. Open the chamber door, please.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "Nobody is meant to be inside during a run.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "helen",
+    "mood": "warm",
+    "text": "Somebody has to show it what a person is for, Clara. It has the chairs. It doesn't know why they face each other.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "Ninety-seven. Helen. Helen, the lamps!",
+    "evidenceReward": "playback",
+    "nextNode": null
+   }
+  ]
+ },
+ "helen_echo": {
+  "id": "helen_echo",
+  "npc": "helen",
+  "conditions": "c5.helen_echo && !c5.helen",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "There you are. You're very nearly on time.",
+    "responses": [
+     {
+      "text": "Doctor Ward. Can you hear me?",
+      "nextNode": "b"
+     },
+     {
+      "text": "Are you a recording?",
+      "nextNode": "c"
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "speaker": "helen",
+    "mood": "warm",
+    "text": "Most of you. You're at sixty per cent. I can hear the parts of you that have sat down.",
+    "nextNode": "d"
+   },
+   {
+    "id": "c",
+    "speaker": "helen",
+    "mood": "think",
+    "text": "I was wondering the same about you.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "helen",
+    "text": "The run has started again. It is finishing everything at once, because nobody ever told it which year to finish. Floor by floor, it will put them all in the same place.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "helen",
+    "mood": "nervous",
+    "text": "You'll find your lobby a little crowded. Don't argue with it. Find out what happened, and in what order, and come up and tell it. It only wants to be told.",
+    "worldStateChanges": {
+     "c5.helen": true
+    },
+    "responses": [
+     {
+      "text": "Why did you do this?",
+      "nextNode": "f"
+     },
+     {
+      "text": "How do I get you out?",
+      "nextNode": "g"
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "speaker": "helen",
+    "mood": "sad",
+    "text": "My daughter's bedroom was knocked down in nineteen fifty-two, to widen a road. I only wanted to see whether the light would still come in the same way.",
+    "nextNode": null
+   },
+   {
+    "id": "g",
+    "speaker": "helen",
+    "text": "I'm not in. I'm unfinished. It's quite different. It's rather like being about to sneeze.",
+    "nextNode": null
+   }
+  ]
+ },
+ "helen_echo2": {
+  "id": "helen_echo2",
+  "npc": "helen",
+  "conditions": "c5.helen",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Go on up. I'll be here. I'm always just about to be here.",
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_merged": {
+  "id": "eleanor_merged",
+  "npc": "eleanor",
+  "conditions": "chapter==6 && !c6.eleanor",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "mood": "nervous",
+    "text": "{name}. Thank goodness. There are two of everything. I've just said good morning to a gentleman who was on the ceiling.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "eleanor",
+    "mood": "nervous",
+    "text": "And there's a photograph. Mr Vale left it on my desk. It's me. It says nineteen eighty-three. I'm wearing this jacket. I'm wearing it now.",
+    "responses": [
+     {
+      "text": "You're part of the building's memory, Eleanor. You have been since that night.",
+      "nextNode": "c",
+      "worldStateChanges": {
+       "eleanor.truth": true
+      }
+     },
+     {
+      "text": "It's a trick of the light. Don't look at it.",
+      "nextNode": "d",
+      "worldStateChanges": {
+       "eleanor.lie": true
+      }
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "speaker": "eleanor",
+    "mood": "sad",
+    "text": "Yes. I think I've known. I think that's why I never take my coat off the hook.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "I'd rather be told. Thank you. People are very kind to me, and never tell me anything.",
+    "nextNode": "f"
+   },
+   {
+    "id": "d",
+    "speaker": "eleanor",
+    "text": "A trick of the light. Yes. That's what it'll be. I'll put it in the drawer.",
+    "nextNode": "f"
+   },
+   {
+    "id": "f",
+    "speaker": "eleanor",
+    "text": "The door by the seats wasn't there this morning. It has your floor on it. I think it wants you to go home. I'd be careful. It's never been very good at corridors.",
+    "worldStateChanges": {
+     "c6.eleanor": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "eleanor_m2": {
+  "id": "eleanor_m2",
+  "npc": "eleanor",
+  "conditions": "chapter>=6",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "eleanor",
+    "text": "The door by the seats, {name}. I'll mind the desk. I've always minded the desk.",
+    "nextNode": null
+   }
+  ]
+ },
+ "daniel_roof": {
+  "id": "daniel_roof",
+  "npc": "daniel",
+  "conditions": "chapter==6 && !c6.daniel",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "daniel",
+    "text": "I came up for air. Look at it. Go on. Look at the city.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "daniel",
+    "mood": "nervous",
+    "text": "It stops. Past the river, it just stops. It's all lines.",
+    "responses": [
+     {
+      "text": "It never surveyed any further than you can see from here.",
+      "nextNode": "c"
+     },
+     {
+      "text": "Don't look at it. Look at me.",
+      "nextNode": "d",
+      "worldStateChanges": {
+       "daniel.anchor": true
+      }
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "speaker": "daniel",
+    "mood": "think",
+    "text": "So that's the edge. That's as far as anybody ever looked out of a window.",
+    "nextNode": "e"
+   },
+   {
+    "id": "d",
+    "speaker": "daniel",
+    "mood": "warm",
+    "text": "Right. You. You're here, you're wet, you're real. I'm Daniel Reed, I moved in in twenty twenty-one, and I owe you a coffee.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "daniel",
+    "text": "Whatever you're going to do up there, {name}, do it for all of them. Not just the ones with a lease.",
+    "worldStateChanges": {
+     "c6.daniel": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "daniel_r2": {
+  "id": "daniel_r2",
+  "npc": "daniel",
+  "conditions": "chapter==6",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "daniel",
+    "text": "The lift comes up here now. Of course it does. Go home, {name}. Finish your board.",
+    "nextNode": null
+   }
+  ]
+ },
+ "clara_choices": {
+  "id": "clara_choices",
+  "npc": "clara",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "clara",
+    "text": "{name}? It's Clara. I'm in the wall between us, I think. You've done it. You've put it in order.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "clara",
+    "text": "Now it will listen to you. It needs one plan to finish. Give it today's, and everything that isn't today will go. Keep them all, and somebody has to stay and look after them.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "clara",
+    "mood": "nervous",
+    "text": "Or you can pull the breaker. They did that last time.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "clara",
+    "mood": "warm",
+    "text": "There is another way. Helen said it, and I didn't write it down, because I thought she was being sentimental. You don't have to choose a year. You have to tell it what the people were for.",
+    "conditions": "secret.ready",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "clara",
+    "text": "Floor Thirteen, {name}. The lift's waiting. It's being very polite about it.",
+    "worldStateChanges": {
+     "c6.choices": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "helen_final": {
+  "id": "helen_final",
+  "npc": "helen",
+  "conditions": "puzzle.P15 && !c7.helen",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "mood": "warm",
+    "text": "Oh, look. A door, a clock, a wall, a picture, a window. That's a room. You've made it a room.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "helen",
+    "text": "It's ready to close. I'm afraid it has to be you who closes it. I've tried. I keep not quite reaching.",
+    "responses": [
+     {
+      "text": "What happens to Eleanor? To Arthur?",
+      "nextNode": "c"
+     },
+     {
+      "text": "What happens to you?",
+      "nextNode": "d"
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "speaker": "helen",
+    "mood": "sad",
+    "text": "In the plan of today, they aren't anywhere. In the plan of everything, they are always here. I never found a kinder way to put it.",
+    "nextNode": "e"
+   },
+   {
+    "id": "d",
+    "speaker": "helen",
+    "mood": "think",
+    "text": "Three per cent of nothing, or three per cent of something. I've had a long time to be curious about it.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "helen",
+    "text": "The console will do whatever you tell it. It always would have. That was the frightening part.",
+    "worldStateChanges": {
+     "c7.helen": true
+    },
+    "nextNode": null
+   }
+  ]
+ },
+ "helen_f2": {
+  "id": "helen_f2",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": true,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Whenever you're ready. I've got rather good at waiting.",
+    "nextNode": null
+   }
+  ]
+ },
+ "end_restore": {
+  "id": "end_restore",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "mood": "warm",
+    "text": "Today, then. That's a good year. It has you in it.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "thomas",
+    "text": "The directory lists twelve floors. I have checked it every morning this week.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "marcus",
+    "mood": "sad",
+    "text": "The reception chair was empty on Saturday. Nobody can tell me who used to sit in it. I've left the lamp on anyway.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "player",
+    "text": "The mirror is on time now. Sometimes I stand in front of it and wait, just to be sure.",
+    "nextNode": null
+   }
+  ]
+ },
+ "end_preserve": {
+  "id": "end_preserve",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "mood": "warm",
+    "text": "All of them, then. You'll want a kettle.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Good evening, {name}. Green tiles today. Isn't that nice.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "Thirteen. Mind the step.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "player",
+    "text": "I keep the keys. I wind the clocks. Every morning I count the floors, and every morning the building counts me.",
+    "nextNode": null
+   }
+  ]
+ },
+ "end_cut": {
+  "id": "end_cut",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "mood": "nervous",
+    "text": "No. Please. It won't stop. It will only wait.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "evelyn",
+    "mood": "nervous",
+    "text": "Power's back. Everything's exactly where it was. That's what worries me.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "Good evening. You must be the new one for Twelve-oh-four. I have been expecting you.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "player",
+    "text": "Twelve storeys, nineteen seventy-nine. It looked smaller in the drawings.",
+    "nextNode": null
+   }
+  ]
+ },
+ "end_complete": {
+  "id": "end_complete",
+  "npc": "helen",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "a",
+    "speaker": "helen",
+    "text": "Ninety-eight. Ninety-nine. Oh. So that's what the chairs were for.",
+    "nextNode": "b"
+   },
+   {
+    "id": "b",
+    "speaker": "clara",
+    "mood": "warm",
+    "text": "Helen? You're forty-three years late for tea.",
+    "nextNode": "c"
+   },
+   {
+    "id": "c",
+    "speaker": "eleanor",
+    "mood": "warm",
+    "text": "I took my coat off the hook. It fits.",
+    "nextNode": "d"
+   },
+   {
+    "id": "d",
+    "speaker": "arthur",
+    "mood": "warm",
+    "text": "The tea's gone cold. Would you believe it. Stone cold.",
+    "nextNode": "e"
+   },
+   {
+    "id": "e",
+    "speaker": "player",
+    "text": "The directory says thirteen floors now. My reflection is exactly on time. It blinked first, though. I'm almost sure it blinked first.",
+    "nextNode": null
+   }
+  ]
+ },
+ "say": {
+  "id": "say",
+  "npc": "player",
+  "conditions": "",
+  "repeat": false,
+  "nodes": [
+   {
+    "id": "start",
+    "speaker": "player",
+    "text": "Ashford Residences. Twelve storeys, nineteen seventy-nine. It looked smaller in the drawings."
+   },
+   {
+    "id": "case",
+    "speaker": "player",
+    "text": "That's everything I own, minus the boxes."
+   },
+   {
+    "id": "key",
+    "speaker": "player",
+    "text": "A twenty-seven. That's the one."
+   },
+   {
+    "id": "wrong",
+    "speaker": "player",
+    "text": "No. That isn't it."
+   },
+   {
+    "id": "home",
+    "speaker": "player",
+    "text": "Twelve-oh-four. Home. Give or take some furniture."
+   },
+   {
+    "id": "unpacked",
+    "speaker": "player",
+    "text": "There. Now it looks like somebody lives here."
+   },
+   {
+    "id": "notyet",
+    "speaker": "player",
+    "text": "Not yet. There's something I have to do first."
+   },
+   {
+    "id": "sleep",
+    "speaker": "player",
+    "text": "I'll close my eyes for a minute."
+   },
+   {
+    "id": "wake",
+    "speaker": "player",
+    "text": "Thirteen minutes past three. That was the lift."
+   },
+   {
+    "id": "button",
+    "speaker": "player",
+    "text": "That button wasn't there this evening."
+   },
+   {
+    "id": "c13",
+    "speaker": "player",
+    "text": "This is my corridor. It's my corridor, and it's wrong."
+   },
+   {
+    "id": "fits",
+    "speaker": "player",
+    "text": "My key fits."
+   },
+   {
+    "id": "alt",
+    "speaker": "player",
+    "text": "Same walls. Same windows. Somebody else's life."
+   },
+   {
+    "id": "cal",
+    "speaker": "player",
+    "text": "November, nineteen eighty-three. The thirteenth is circled."
+   },
+   {
+    "id": "photo13",
+    "speaker": "player",
+    "text": "This was my photograph. That isn't my family."
+   },
+   {
+    "id": "mirror",
+    "speaker": "player",
+    "text": "It's late. My reflection is late."
+   },
+   {
+    "id": "clock13",
+    "speaker": "player",
+    "text": "It's running backwards."
+   },
+   {
+    "id": "tvback",
+    "speaker": "player",
+    "text": "The time is counting down. The footage is running backwards."
+   },
+   {
+    "id": "loop",
+    "speaker": "player",
+    "text": "I pressed twelve. This isn't twelve."
+   },
+   {
+    "id": "back",
+    "speaker": "player",
+    "text": "Blue carpet. Thank God. Blue carpet."
+   },
+   {
+    "id": "evening",
+    "speaker": "player",
+    "text": "It's evening again. I don't remember the morning."
+   },
+   {
+    "id": "landing",
+    "speaker": "player",
+    "text": "I've been on this landing before."
+   },
+   {
+    "id": "stairok",
+    "speaker": "player",
+    "text": "That door wasn't open before."
+   },
+   {
+    "id": "exit1202",
+    "speaker": "player",
+    "text": "I went up all those stairs. This is my own corridor."
+   },
+   {
+    "id": "numbers",
+    "speaker": "player",
+    "text": "The wall says one thing, and the tape says another."
+   },
+   {
+    "id": "wall",
+    "speaker": "player",
+    "text": "There's a draught. There is a door behind this paper."
+   },
+   {
+    "id": "b3",
+    "speaker": "player",
+    "text": "This was under us the whole time."
+   },
+   {
+    "id": "reg",
+    "speaker": "player",
+    "text": "Subject thirteen. Morgan."
+   },
+   {
+    "id": "merge",
+    "speaker": "player",
+    "text": "All of it. All at once."
+   },
+   {
+    "id": "rule",
+    "speaker": "player",
+    "text": "If the corridor is true, walk on. If anything has changed, turn back."
+   },
+   {
+    "id": "roof",
+    "speaker": "player",
+    "text": "The city isn't finished."
+   },
+   {
+    "id": "final",
+    "speaker": "player",
+    "text": "Floor Thirteen. For the last time, one way or another."
+   },
+   {
+    "id": "noanswer",
+    "speaker": "player",
+    "text": "No answer."
+   },
+   {
+    "id": "dark",
+    "speaker": "player",
+    "text": "I should use the torch."
+   },
+   {
+    "id": "six",
+    "speaker": "player",
+    "text": "Six floors that aren't there, and one that is."
+   },
+   {
+    "id": "good",
+    "speaker": "player",
+    "text": "Of course. That's how it fits together."
+   },
+   {
+    "id": "lk_bell",
+    "speaker": "player",
+    "text": "She's right there. That was rude of me."
+   },
+   {
+    "id": "lk_paint1",
+    "speaker": "player",
+    "text": "A harbour at dusk. A lighthouse, three little boats."
+   },
+   {
+    "id": "lk_paint1b",
+    "speaker": "player",
+    "text": "The lighthouse. It was always there. I checked."
+   },
+   {
+    "id": "lk_paint2",
+    "speaker": "player",
+    "text": "The same harbour. Somebody has taken the lighthouse out of it."
+   },
+   {
+    "id": "lk_paint3",
+    "speaker": "player",
+    "text": "This building, at sunset. Every window is lit, and there are twelve rows."
+   },
+   {
+    "id": "lk_notice1",
+    "speaker": "player",
+    "text": "Recycling on Tuesdays. Lift works, tenth to the thirteenth. A lost cat called Minute."
+   },
+   {
+    "id": "lk_notice2",
+    "speaker": "player",
+    "text": "The lost cat again. The date on it is November, nineteen eighty-three."
+   },
+   {
+    "id": "lk_photo",
+    "speaker": "player",
+    "text": "Mum, Dad and me, at the seaside. Everybody is squinting."
+   },
+   {
+    "id": "lk_laptop",
+    "speaker": "player",
+    "text": "My model of the building. I built it from the plans before I ever saw the place. Twelve floors."
+   },
+   {
+    "id": "lk_laptop2",
+    "speaker": "player",
+    "text": "I never drew a thirteenth floor. The file says I saved it at thirteen minutes past three."
+   },
+   {
+    "id": "lk_mirror",
+    "speaker": "player",
+    "text": "I look tired. That's fair."
+   },
+   {
+    "id": "lk_mirror3",
+    "speaker": "player",
+    "text": "It blinked. I didn't."
+   },
+   {
+    "id": "lk_door",
+    "speaker": "player",
+    "text": "Nobody answers."
+   },
+   {
+    "id": "lk_door1202",
+    "speaker": "player",
+    "text": "Painted shut, and painted over again."
+   },
+   {
+    "id": "lk_deskdrawer",
+    "speaker": "player",
+    "text": "Empty, except for a pencil mark in the bottom. Thirteen oh four."
+   },
+   {
+    "id": "lk_beddrawer",
+    "speaker": "player",
+    "text": "Spare batteries. I'm glad I'm the kind of person who packs spare batteries."
+   },
+   {
+    "id": "lk_cupboard",
+    "speaker": "player",
+    "text": "Two mugs. I only own one mug."
+   },
+   {
+    "id": "lk_locker",
+    "speaker": "player",
+    "text": "A raincoat, a flask, and a counter, the kind you click. It says twelve."
+   },
+   {
+    "id": "lk_belldrawer",
+    "speaker": "player",
+    "text": "Birthday cards. All of them for the same birthday."
+   },
+   {
+    "id": "lk_photos1207",
+    "speaker": "player",
+    "text": "A wedding, and a boy with a kite. The glass is warm."
+   },
+   {
+    "id": "lk_clock1207",
+    "speaker": "player",
+    "text": "It says thirteen minutes past three. The pendulum isn't moving."
+   },
+   {
+    "id": "lk_theodolite",
+    "speaker": "player",
+    "text": "It's pointed at the middle of my own living room."
+   },
+   {
+    "id": "lk_musicbox",
+    "speaker": "player",
+    "text": "Five notes. The same five notes the lift plays."
+   },
+   {
+    "id": "lk_model",
+    "speaker": "player",
+    "text": "Thirteen floors. The top one is glass."
+   },
+   {
+    "id": "lk_jars",
+    "speaker": "player",
+    "text": "Plaster, dust, a scrap of wallpaper. Each one is labelled with a flat, and a name."
+   },
+   {
+    "id": "lk_nursery",
+    "speaker": "player",
+    "text": "A cot, a rocking horse, and stars on the ceiling. Nobody in the picture."
+   },
+   {
+    "id": "lk_breaker",
+    "speaker": "player",
+    "text": "Circuit thirteen. One pull and it would all go quiet. They thought so too."
+   },
+   {
+    "id": "lk_phone13",
+    "speaker": "player",
+    "text": "No dialling tone. Just a room, listening."
+   },
+   {
+    "id": "lk_stairs",
+    "speaker": "player",
+    "text": "The service stairs. Locked."
+   },
+   {
+    "id": "lk_quiet",
+    "speaker": "player",
+    "text": "That sounded like furniture. Somebody being careful with it."
+   },
+   {
+    "id": "lk_window",
+    "speaker": "player",
+    "text": "Rain, and the whole city behind it."
+   },
+   {
+    "id": "lk_empty",
+    "speaker": "player",
+    "text": "Nothing there now."
+   }
+  ]
+ }
+}

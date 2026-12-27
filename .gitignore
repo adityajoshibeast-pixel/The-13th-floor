@@ -1,0 +1,21 @@
+# made by the tools, never committed
+node_modules
+dist
+release
+tests/out
+*.log
+__pycache__
+*.pyc
+store/art
+store/listing
+sources
+
+# Microsoft Store packages and their keys. The .lekb file is a private key: keep it safe, keep it out of here.
+*.lekb
+*.cekb
+*.ekb
+*.msixvc
+*.phd
+store-key*
+.env
+.env.*

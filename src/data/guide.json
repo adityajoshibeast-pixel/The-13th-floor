@@ -1,0 +1,110 @@
+{
+ "en": {
+  "tabs": ["Start here", "Controls", "What to do", "Puzzles", "Endings", "Tips"],
+  "start": [
+   ["h", "What this game is"],
+   ["p", "You are Alex or Amelia Morgan, moving into Apartment 1204 of a twelve-storey building on a rainy Friday. That night the lift comes to your floor by itself, and it has grown a button marked 13."],
+   ["p", "There is no fighting and nobody can kill you. You walk, look closely, read, talk and solve puzzles. The building is the enemy and the mystery."],
+   ["h", "Your aim"],
+   ["p", "Find out what Floor 13 is, collect evidence, and in the last chapter decide what the building should become. The game has 7 chapters, 15 main puzzles, 5 optional ones and 4 endings. Expect two hours or more the first time."],
+   ["h", "Your first ten minutes"],
+   ["ol", ["Pick up the suitcase in the street and go in through the glass doors.", "Talk to Eleanor at the desk. She will let you sort through the spilled keys.", "Look at your own mailbox (through the arch) and the key register, then find the key with the same code stamped on its back.", "Read the building directory, call the lift and press 12.", "Turn left out of the lift. Your door is the last one on the far side."]]
+  ],
+  "controls": { "head": ["Key", "What it does"], "rows": [["forward back left right", "Walk"], ["mouse", "Look around"], ["run", "Run"], ["crouch", "Crouch (hold)"], ["interact", "Open, read, talk, take. Hold it when the prompt says Hold"], ["flashlight", "Torch. It never runs out"], ["objectives", "What to do now, with a hint button"], ["journal", "Everything you have read and heard"], ["inventory", "What you are carrying. Turn things over: the back often matters"], ["evidence", "Evidence board. Join two pieces that belong together"], ["map", "Building map"], ["pause", "Pause, save, settings, this guide"], ["lmb", "Pick, drag and turn things in puzzles"], ["wheel", "Turn a dial or a piece, zoom an object"], ["rmb", "Put an object down or leave a puzzle"]], "note": "Every key can be changed in Settings, Controls. If the mouse pointer stays visible, click once in the game." },
+  "play": [
+   ["h", "How it works"],
+   ["ul", ["A new aim appears at the top left. Press the objectives key at any time to see it again and to ask for a hint.", "Look for the small dot in the middle of the screen. When it turns yellow you can use what you are looking at.", "Read everything. Codes, dates and names from one room solve puzzles in another. The journal keeps them for you.", "Puzzles never lock you out. You can leave, come back, start again and ask for up to three hints, each one clearer than the last.", "The game saves by itself after every step. You also have three slots of your own in the pause menu."]],
+   ["h", "Chapter by chapter (light spoilers)"],
+   ["d", "Chapter 1, The Arrival", "Get your key, ride to 12, unpack the three marked boxes, check the clock and the calendar, talk to the neighbour who knocks, answer the intercom, go to bed. At 03:13 the lift comes. Step inside."],
+   ["d", "Chapter 2, The Extra Button", "Press 13. Find the copy of your flat. Look at the calendar, the photograph, the clock, the television and the bathroom mirror. Answer the telephone. The lift will not take you home until you repeat its last journey."],
+   ["d", "Chapter 3, Different Versions", "Marcus (Security, behind the reception desk) has the camera recordings. His pass opens the basement: Evelyn is in the workshop, Thomas in the archive. Then ride to 13 again to meet Arthur, and look in on Daniel. Five statements in hand, date them on the board in your kitchen."],
+   ["d", "Chapter 4, The Impossible Building", "The lift is out, so take the stairs at the far east end of Floor 12. After the stairs and the mirror room, measure the west wing, find the hidden flat and meet Clara. Collect six torn pieces of a plan and put them together on the big table in the archive."],
+   ["d", "Chapter 5, Project PALISADE", "Level B3. Open the terminal, read the five records (offices, observation, environments, data), then the console in the control room. Somebody is waiting in the chamber."],
+   ["d", "Chapter 6, The Reconstruction", "What you tell Eleanor matters. Walk the corridor that repeats, meet Daniel on the roof, and put eight dates in order at home. This is the last chance to look for anything you have missed."],
+   ["d", "Chapter 7, The Final Floor", "Give five anchors their true year, speak to Dr Ward, and choose."]
+  ],
+  "puzzles": { "intro": "Open a puzzle to see its hints, from gentle to exact. The last line is the answer.", "main": "Main puzzles", "opt": "Optional puzzles (each one gives a memory, needed for the secret ending)", "answer": "Answer" },
+  "endings": [
+   ["h", "There are 4 endings"],
+   ["p", "Three can be reached by anybody who gets to the final console. The fourth is secret and has to be earned."],
+   ["e", "A", "Restore", "Name today as the only true year.", "Always available."],
+   ["e", "B", "Preserve", "Keep every version of the building, and stay to look after it.", "Win Clara's trust in Chapter 4 (tell her she can trust you, or ask her to come with you), or collect at least 30 pieces of evidence."],
+   ["e", "C", "Cut the Power", "Pull the breaker, the way they did in 1983.", "Always available."],
+   ["e", "D", "Complete (secret)", "Finish the run by telling it what the people were for.", "Four things before you ride to the last floor: solve all five optional puzzles, tell Eleanor the truth at the start of Chapter 6, win Clara's trust, and hold at least 35 pieces of evidence. The evidence board shows how far you are."],
+   ["p", "After an ending you can load the autosave from just before the final console and choose differently."]
+  ],
+  "tips": [
+   ["h", "Playing well"],
+   ["ul", ["Turn objects over in the inventory. Stamps and notes are on the back.", "If a room feels wrong, compare it with the one you know. That is usually the puzzle.", "Two documents on the evidence board with a bright pin belong together. Click one, then the other.", "Lost? Pause and choose I am stuck. It puts you back at a safe place in the same room."]],
+   ["h", "If the game runs slowly"],
+   ["ul", ["Settings, Graphics: set Quality to Low, then lower Internal resolution to 70 or 60 per cent.", "Plug the laptop in and close the browser. Integrated graphics slow down on battery.", "Turn the frame limit to 30 for a steadier picture.", "The Benchmark on the main menu measures your computer and suggests a preset."]],
+   ["h", "Comfort"],
+   ["ul", ["Reduced motion removes head bob and camera flights. Reduced scares removes sudden sounds and the late reflection. Neither changes a single puzzle.", "Subtitles are on by default and can be made larger."]]
+  ]
+ },
+ "hi": {
+  "tabs": ["Shuruaat", "Controls", "Kya karna hai", "Puzzles", "Endings", "Tips"],
+  "start": [
+   ["h", "Ye game kya hai"],
+   ["p", "Aap Alex ya Amelia Morgan ho. Baarish wali Friday ko aap 12 floor ki building Ashford Residences ke Apartment 1204 mein shift ho rahe ho. Usi raat lift apne aap aapke floor par aati hai, aur usme ek naya button hai: 13."],
+   ["p", "Isme ladai nahi hai aur koi aapko maar nahi sakta. Aapko ghoomna hai, dhyan se dekhna hai, padhna hai, logon se baat karni hai aur puzzles solve karne hain. Building hi asli raaz hai."],
+   ["h", "Aapka goal"],
+   ["p", "Pata lagao ki Floor 13 kya hai, evidence jama karo, aur last chapter mein decide karo ki building ka kya hoga. Game mein 7 chapters, 15 main puzzles, 5 optional puzzles aur 4 endings hain. Pehli baar mein 2 ghante ya usse zyada lag sakte hain."],
+   ["h", "Pehle 10 minute"],
+   ["ol", ["Sadak par rakha suitcase uthao aur kaanch ke darwaze se andar jao.", "Desk par Eleanor se baat karo. Phir wo aapko giri hui chaabiyan dekhne degi.", "Arch ke andar apna mailbox aur desk par key register dekho. Jis chaabi ke peeche wahi code likha ho, wo aapki hai.", "Building directory padho, lift bulao aur 12 dabao.", "Lift se nikal kar left (baayein) jao. Saamne wali side ka aakhri darwaza aapka hai."]]
+  ],
+  "controls": { "head": ["Key", "Kaam"], "rows": [["forward back left right", "Chalna"], ["mouse", "Idhar-udhar dekhna"], ["run", "Daudna"], ["crouch", "Jhukna (daba kar rakho)"], ["interact", "Kholna, padhna, baat karna, uthana. Jab Hold likha ho to daba kar rakho"], ["flashlight", "Torch. Battery kabhi khatam nahi hoti"], ["objectives", "Abhi kya karna hai, hint button ke saath"], ["journal", "Jo kuch padha aur suna, sab yahan"], ["inventory", "Aapke paas ka saaman. Cheezon ko palat kar dekho, peeche aksar kuch likha hota hai"], ["evidence", "Evidence board. Do judi hui cheezon ko jodo"], ["map", "Building ka map"], ["pause", "Pause, save, settings aur ye guide"], ["lmb", "Puzzle mein cheez chunna, kheenchna, ghumana"], ["wheel", "Dial ya tukda ghumana, zoom karna"], ["rmb", "Cheez wapas rakhna ya puzzle se bahar aana"]], "note": "Settings, Controls mein har key badal sakte ho. Agar mouse pointer dikhta rahe to game par ek baar click karo." },
+  "play": [
+   ["h", "Game kaise chalta hai"],
+   ["ul", ["Naya kaam upar left mein dikhta hai. Objectives key dabane par wo phir dikhega aur wahin se hint bhi le sakte ho.", "Screen ke beech ki chhoti dot jab peeli ho jaye, to jis cheez ko dekh rahe ho use use kar sakte ho.", "Sab kuch padho. Ek kamre ka code ya date doosre kamre ka puzzle kholta hai. Journal sab yaad rakhta hai.", "Puzzle mein aap kabhi phansoge nahi. Chhod kar jao, wapas aao, dobara shuru karo, aur 3 hints tak lo. Har hint pehli se zyada saaf hoti hai.", "Har step ke baad game apne aap save hota hai. Pause menu mein aapke 3 apne slots bhi hain."]],
+   ["h", "Chapter by chapter (halke spoilers)"],
+   ["d", "Chapter 1, The Arrival", "Chaabi lo, 12 par jao, teen likhe hue boxes kholo, ghadi aur calendar dekho, darwaza khatkhatane wale padosi se baat karo, intercom uthao, so jao. 03:13 par lift aayegi. Andar jao."],
+   ["d", "Chapter 2, The Extra Button", "13 dabao. Apne flat ki copy dhundo. Calendar, photo, ghadi, TV aur bathroom ka mirror dekho. Phone uthao. Lift tab tak ghar nahi le jayegi jab tak uska pichhla safar dobara na karo."],
+   ["d", "Chapter 3, Different Versions", "Marcus (Security, reception desk ke peeche) ke paas camera recordings hain. Uska pass basement kholta hai: Evelyn workshop mein, Thomas archive mein. Phir 13 par Arthur se milo aur Daniel ko dekho. Paanch statements mil jayein to apni kitchen ke board par unke saal lagao."],
+   ["d", "Chapter 4, The Impossible Building", "Lift band hai, to Floor 12 ke bilkul east end ki seedhiyan lo. Seedhiyon aur mirror room ke baad west wing naapo, chhupa hua flat dhundo aur Clara se milo. Plan ke 6 phate tukde jama karke archive ki badi table par jodo."],
+   ["d", "Chapter 5, Project PALISADE", "Level B3. Terminal kholo, 5 records padho (offices, observation, environments, data), phir control room ka console. Chamber mein koi intezaar kar raha hai."],
+   ["d", "Chapter 6, The Reconstruction", "Eleanor ko aap jo bolte ho uska asar hota hai. Repeat hone wala corridor paar karo, chhat par Daniel se milo, aur ghar par 8 dates order mein lagao. Kuch chhoot gaya ho to dhundne ka ye aakhri mauka hai."],
+   ["d", "Chapter 7, The Final Floor", "Paanch anchors ko unka sahi saal do, Dr Ward se baat karo, aur faisla karo."]
+  ],
+  "puzzles": { "intro": "Puzzle par click karo. Hints halki se saaf ki taraf jaati hain. Aakhri line jawab hai.", "main": "Main puzzles", "opt": "Optional puzzles (har ek se ek memory milti hai, secret ending ke liye zaroori)", "answer": "Jawab",
+   "text": {
+    "P01": ["Paper tag jhooth bol sakta hai. Chaabi ko palto, peeche code likha hai.", "1204 ka code aapke mailbox par aur desk ke register mein hai.", "A-27 wali chaabi lo."],
+    "P02": ["Lift ke certificate par tareeka likha hai. Flat ka TV wo safar dikhata hai.", "TV ka time ulta chal raha hai, matlab film ulti hai.", "Lift mein 1, 4, 9, 12 dabao."],
+    "P03": ["Jab main aaya tab baarish thi. Suitcase lift mein mere paas tha.", "Lobby ki photo mein ghadi hai, dono lift photos mein floor number hai.", "Street, lobby, suitcase wali lift, corridor, 13 wali lift, basement."],
+    "P04": ["Pehle deewar dekho, phir chhat se latki cheez.", "Deewar, jhoomar, ghadi, sofa, lift ke darwaze.", "Paanchon par click karo. Eleanor nahi badli, wahi to problem hai."],
+    "P05": ["Bench ke paas log par teen asli frequency likhi hain.", "Dial 1.5 kam dikhata hai. Har number se 1.5 ghatao.", "89.8, phir 96.4, phir 102.7. Awaaz aane tak ruko."],
+    "P06": ["Opening bahar ki plaque par hai. Run tab hua jab lift ne jagaya. Arrival aapka aane ka time hai.", "Sealing ka time basement storage ke trunk mein hai: paune paanch.", "Opening 10:30, Run 3:13, Sealing 4:45, Arrival 7:20."],
+    "P07": ["Peele notice par likha hai: lamps neeche se padho. Jala = upar, bujha = neeche.", "Lamps beech ke khambe par hain, har floor par 6.", "Upar, upar, neeche, upar, neeche, upar."],
+    "P08": ["Roshni jis mirror ko chhuye use ghumao, jab tak wo agle mirror tak na pahunche.", "Rasta: paas wala, door left, door right, paas right, phir lens.", "Har mirror 45 degree par hona chahiye."],
+    "P09": ["West corridor ki deewar ke neeche 3 brass studs hain. Teenon se naapo.", "Poora 13.8 m hai. 1205 sirf 6.8 m ka hai.", "Lift lobby aur 1205 ke beech 7 m gayab hain. Plan par wahi deewar chuno, phir usko dabao."],
+    "P10": ["Har baat mein ek cheez hai jo saal batati hai: tile ya oak, brown ya blue carpet, liftman ya button.", "Green tile aur liftman 1983. Blue carpet 1998. Oak aur LED aaj.", "Eleanor 1983, Arthur 1983, Daniel 1998, Marcus 2026, Thomas 2026."],
+    "P11": ["Mouse wheel se tukda ghumao. Likhai seedhi honi chahiye.", "Title block neeche right mein hai. 13th floor sabse upar.", "Har tukde ke bahar wale kinare par letter likha hai. Upar A B, beech mein C D, neeche E F."],
+    "P12": ["Pehla corridor yaad kar lo: vase, extinguisher, paudha, painting, ghadi, door numbers.", "Darwaze ke upar ka number sahi jawab ginta hai. Ek galti aur wapas zero.", "Kuch na badla ho to aage jao, badla ho to wapas mudo. Lagataar 5 baar."],
+    "P13": ["Desk par visitor protocol sab batata hai.", "Staff number badge par hai. Pehla kamra: palna, jhoolne wala ghoda, taare. Ghadiyan ghante par ruki hain.", "PB-0447, NURSERY, 12-12-6."],
+    "P14": ["Har date aapke padhe hue documents mein hai. Journal dekho.", "Institute, pehla kamra, upar ki building, run, seal, kaata hua flat, Arthur, aur main.", "1968, 1974, 1979, 1983, 1984, 1989, 1998, 2026."],
+    "P15": ["Number mere darwaze ka hai. Ghadi run ke saath ruki. Wallpaper pehle kamre ka hai.", "Painting nayi building ki hai. Khidki mein adhoora sheher hai.", "Number 2026, Clock 1983, Wallpaper 1974, Painting 1979, Window UNFINISHED."],
+    "O1": ["Mail room ka postcard padho.", "Building jis din khuli: din, phir mahina. Bahar plaque dekho.", "0109."],
+    "O2": ["Laundry ki deewar par rota mein sabki settings hain.", "Ghadi Mr Bell ki hai.", "Machine 3, 40 degree, 25 minute."],
+    "O3": ["Black king apne hi pyaadon mein phansa hai.", "White bishop saamne wale khane ko bacha raha hai.", "Queen ko g7 par rakho."],
+    "O4": ["Building mein baar baar aane wale numbers socho.", "Bearing = run ka time. Elevation = asli floors. Channel = wo floor jo hai hi nahi.", "Bearing 313, elevation 12, channel 13."],
+    "O5": ["Lift ke darwaze ki dhun suno. Clara ka music box wahi bajata hai.", "G se shuru, aur ek octave neeche G par khatam.", "G, E, C, D, neeche wala G."]
+   } },
+  "endings": [
+   ["h", "Game mein 4 endings hain"],
+   ["p", "Teen endings har wo player le sakta hai jo final console tak pahunche. Chauthi secret hai, use kamana padta hai."],
+   ["e", "A", "Restore", "Aaj ke saal ko hi sach maano. Baaki sab chala jayega.", "Hamesha available."],
+   ["e", "B", "Preserve", "Building ke saare versions bachao, aur unki dekhbhaal ke liye wahin ruk jao.", "Chapter 4 mein Clara ka bharosa jeeto (use bolo ki wo aap par bharosa kar sakti hai, ya use saath chalne ko kaho), ya kam se kam 30 evidence jama karo."],
+   ["e", "C", "Cut the Power", "Breaker gira do, jaise 1983 mein kiya tha.", "Hamesha available."],
+   ["e", "D", "Complete (secret)", "Run ko poora karo aur use batao ki log kis liye the.", "Aakhri floor par jaane se pehle 4 cheezein: paanchon optional puzzles solve karo, Chapter 6 ke shuru mein Eleanor ko sach batao, Clara ka bharosa jeeto, aur kam se kam 35 evidence rakho. Evidence board par progress dikhti hai."],
+   ["p", "Ek ending dekhne ke baad final console se pehle wala autosave load karke doosra faisla le sakte ho."]
+  ],
+  "tips": [
+   ["h", "Achhe se khelne ke liye"],
+   ["ul", ["Inventory mein cheezon ko palat kar dekho. Stamp aur notes peeche hote hain.", "Kamra ajeeb lage to use asli wale se compare karo. Aksar wahi puzzle hota hai.", "Evidence board par chamakti pin wale do documents jude hue hain. Pehle ek par, phir doosre par click karo.", "Phans gaye? Pause karke I am stuck chuno. Aap usi kamre ki safe jagah par aa jaoge."]],
+   ["h", "Agar game slow chale"],
+   ["ul", ["Settings, Graphics: Quality ko Low karo, phir Internal resolution 70 ya 60 percent karo.", "Laptop ko charger par lagao aur browser band karo. Battery par integrated graphics slow ho jaata hai.", "Frame limit 30 rakho to picture zyada smooth rahegi.", "Main menu ka Benchmark aapke computer ko naap kar sahi preset batata hai."]],
+   ["h", "Aaram ke liye"],
+   ["ul", ["Reduced motion se sar ka hilna aur camera flight band ho jaati hai. Reduced scares se achanak awaazein aur late reflection band. Puzzles par koi asar nahi.", "Subtitles pehle se on hain aur bade kiye ja sakte hain."]]
+  ]
+ }
+}
